@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaçSıra – takım istatistik sıralaması</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F2F4F1,#0C1611);--panel:light-dark(#FFFFFF,#13231A);--ink:light-dark(#111A14,#F2F5F1);--soft:light-dark(#4B5A50,#A9BBAE);--line:light-dark(#D9E0DA,#22382B);--acc:#F4D35E;--pitch:light-dark(#2E7D4F,#3FA36A);--chip:light-dark(#E6ECE7,#1B3024)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:560px;margin:0 auto;padding:14px 14px 32px}
+.num{font-family:'Barlow Condensed',sans-serif;font-variant-numeric:tabular-nums}
+button,select{font:inherit}
+button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hd{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
+.hd h1{margin:0;font:800 34px/1 'Barlow Condensed',sans-serif}
+.hd h1 span{color:var(--pitch)}
+.upd{font-size:13px;color:var(--soft);text-align:end}
+.note{background:var(--chip);font-size:13px;border-radius:10px;padding:8px 12px;margin:0 0 12px}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;height:44px;padding:0 16px;border-radius:999px;border:none;background:var(--chip);color:var(--ink);font:700 18px/1 'Barlow Condensed',sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.ctl{display:flex;gap:8px;margin:10px 0 12px;flex-wrap:wrap}
+.ctl select{flex:1 1 180px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);padding:0 10px;font-weight:600}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;flex:none}
+.seg button{height:41px;padding:0 12px;border:none;background:var(--panel);color:var(--ink);font-weight:700;font-size:14px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--pitch);color:#fff}
+.pages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;gap:14px;scrollbar-width:none}
+.pages::-webkit-scrollbar{display:none}
+.page{flex:0 0 100%;scroll-snap-align:start;background:var(--panel);border-radius:20px;padding:16px 14px 10px;border:1px solid var(--line)}
+.ph{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.ph h2{margin:0;font:800 30px/1 'Barlow Condensed',sans-serif}
+.ph small{color:var(--soft);font-size:13px}
+.lgavg{font-size:13px;color:var(--soft);margin:4px 0 10px}
+.row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:10px 2px;border-top:1px solid var(--line)}
+.rk{font:800 24px/1 'Barlow Condensed',sans-serif;color:var(--soft);text-align:center}
+.row.top .rk{color:var(--pitch)}
+.row:first-child .rk{color:#C9A227}
+.tm{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{font-size:12.5px;color:var(--soft)}
+.val{font:800 28px/1 'Barlow Condensed',sans-serif;text-align:end;white-space:nowrap}
+.val small{display:block;font:600 12px/1.3 Inter,sans-serif;color:var(--soft)}
+.bar{grid-column:2/4;height:6px;border-radius:6px;background:var(--chip);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pitch);border-radius:6px}
+.row:first-child .bar i{background:var(--acc)}
+.empty{color:var(--soft);padding:24px 4px;text-align:center}
+.nav{display:flex;gap:10px;margin-top:12px}
+.nav button{flex:1;height:48px;border-radius:14px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:700 18px/1 'Barlow Condensed',sans-serif;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hd">
+<h1>Maç<span>Sıra</span></h1>
+<div class="upd">Son güncelleme<br><b class="num" style="font-size:17px" id="upd">…</b></div>
+</header>
+<p class="note" id="note">Veriler yükleniyor…</p>
+<nav class="tabs" id="tabs" role="tablist" aria-label="İstatistik sayfaları"></nav>
+<div class="ctl">
+<select id="lig" aria-label="Lig"></select>
+<div class="seg" role="group" aria-label="Sıra yönü"><button type="button" data-o="desc" aria-pressed="true">En çok</button><button type="button" data-o="asc" aria-pressed="false">En az</button></div>
+</div>
+<main class="pages" id="pages"></main>
+<div class="nav"><button type="button" id="prev">‹ Önceki</button><button type="button" id="next">Sonraki ›</button></div>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const LIGS={ING:'Premier League',ISP:'La Liga',ITA:'Serie A',ALM:'Bundesliga',FRA:'Ligue 1',TUR:'Süper Lig',HOL:'Eredivisie',POR:'Liga Portugal',BEL:'Belçika Pro Lig',ING2:'Championship'};
+const STATS=[
+ {id:'gol',ad:'Gol atma',bir:'gol / maç',d:2},
+ {id:'yenen',ad:'Gol yeme',bir:'yenen gol / maç',d:2},
+ {id:'korner',ad:'Korner',bir:'korner / maç',d:1,partial:1},
+ {id:'ofsayt',ad:'Ofsayt',bir:'ofsayt / maç',d:1,partial:1},
+ {id:'kart',ad:'Kart',bir:'kart / maç',d:2},
+ {id:'kg',ad:'KG',bir:'maçların %',d:0,pct:1},
+ {id:'ust25',ad:'2.5 Üst',bir:'maçların %',d:0,pct:1},
+ {id:'alt25',ad:'2.5 Alt',bir:'maçların %',d:0,pct:1}
+];
+let D=null,ord='desc',lig='all',cur=0;
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(v,d)=>v.toFixed(d).replace('.',',');
+
+$('tabs').innerHTML=STATS.map((S,i)=>`<button class="tab" type="button" role="tab" aria-selected="${i===0}">${S.ad}</button>`).join('');
+$('lig').innerHTML='<option value="all">Tüm ligler</option>'+Object.entries(LIGS).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+
+function render(){
+ const list=D.teams.filter(T=>lig==='all'||T.lc===lig);
+ const pr=D.progress;
+ $('pages').innerHTML=STATS.map(S=>{
+  const ok=list.filter(T=>T.stats[S.id]&&T.stats[S.id].v!=null);
+  const rows=ok.sort((a,b)=>ord==='desc'?b.stats[S.id].v-a.stats[S.id].v:a.stats[S.id].v-b.stats[S.id].v);
+  const mx=Math.max(1e-9,...ok.map(T=>T.stats[S.id].v));
+  const avg=ok.length?ok.reduce((a,T)=>a+T.stats[S.id].v,0)/ok.length:0;
+  const info=S.partial?`Veri toplanıyor: ${pr.mac_istatistik}/${pr.toplam} maç`:`Ortalama: ${fmt(avg,S.d)}${S.pct?'%':''} · ${rows.length} takım`;
+  return `<section class="page" role="tabpanel" aria-label="${S.ad}">
+<div class="ph"><h2>${S.ad}</h2><small>Sezon ortalaması · ${ord==='desc'?'en çok':'en az'}</small></div>
+<p class="lgavg">${info}</p>
+${rows.length?rows.map((T,i)=>{const s=T.stats[S.id];return `<div class="row${i<3?' top':''}"><span class="rk">${i+1}</span><div><div class="tm">${esc(T.name)}</div><div class="meta">${esc(LIGS[T.lc]||T.lc)} · ${s.n} maç</div></div><div class="val num">${fmt(s.v,S.d)}${S.pct?'%':''}<small>${S.bir}</small></div><div class="bar"><i style="width:${Math.round(s.v/mx*100)}%"></i></div></div>`}).join(''):'<p class="empty">Bu istatistik için henüz veri yok. Her gün yeni maçlar ekleniyor.</p>'}
+</section>`}).join('');
+ const p=$('pages');p.style.scrollBehavior='auto';p.scrollLeft=cur*(p.clientWidth+14);p.style.scrollBehavior='';
+}
+function setTab(i){cur=i;[...$('tabs').children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));$('tabs').children[i].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})}
+function go(i){i=Math.max(0,Math.min(STATS.length-1,i));setTab(i);$('pages').children[i].scrollIntoView({block:'nearest',inline:'start',behavior:'smooth'})}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)go([...$('tabs').children].indexOf(b))});
+$('prev').addEventListener('click',()=>go(cur-1));
+$('next').addEventListener('click',()=>go(cur+1));
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+let tmr;$('pages').addEventListener('scroll',()=>{clearTimeout(tmr);tmr=setTimeout(()=>{const p=$('pages');const i=Math.round(p.scrollLeft/(p.clientWidth+14));if(i!==cur)setTab(i)},80)});
+$('lig').addEventListener('change',e=>{lig=e.target.value;if(D)render()});
+document.querySelectorAll('[data-o]').forEach(b=>b.addEventListener('click',()=>{ord=b.dataset.o;document.querySelectorAll('[data-o]').forEach(x=>x.setAttribute('aria-pressed',x===b));if(D)render()}));
+
+fetch('data/stats.json?'+Date.now()).then(r=>r.json()).then(d=>{
+ D=d;
+ $('upd').textContent=new Date(d.updated).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'});
+ $('note').textContent=`${d.season}-${String(d.season+1).slice(2)} sezonu verisi (test). 10 ligin ilk 5 takımı, sezon başından itibaren birikimli ortalama.`;
+ render();
+}).catch(()=>{$('note').textContent='Veri yüklenemedi. Biraz sonra tekrar dene.'});
+}
+</script>
+</body>
+</html>
