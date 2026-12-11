@@ -22,8 +22,11 @@ def get(path):
     time.sleep(6.5)  # ucretsiz plan: dakikada 10 istek
     req = urllib.request.Request("https://v3.football.api-sports.io" + path,
                                  headers={"x-apisports-key": KEY})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        d = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.load(r)
+    except Exception as e:  # 429 (gunluk limit) vb.: dur, eldekini kaydet
+        raise Stop(f"istek hatasi: {e}")
     if d.get("errors"):
         raise Stop(f"API hatasi: {d['errors']}")
     return d["response"]
