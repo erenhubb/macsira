@@ -1,7 +1,7 @@
 # API-Football bağlantı testi: anahtar çalışıyor mu, güncel sezon verisi geliyor mu?
 import os, json, urllib.request
 
-KEY = os.environ["API_FOOTBALL_KEY"]
+KEY = os.environ["API_FOOTBALL_KEY"].strip()
 BASE = "https://v3.football.api-sports.io"
 
 def get(path):
