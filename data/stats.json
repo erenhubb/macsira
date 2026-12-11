@@ -1,0 +1,2160 @@
+{
+ "season": 2024,
+ "updated": "2026-12-11T23:16+00:00",
+ "progress": {
+  "mac_istatistik": 0,
+  "toplam": 1090
+ },
+ "teams": [
+  {
+   "id": 40,
+   "name": "Liverpool",
+   "lc": "ING",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 2.26,
+     "son5": 2.2,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.84,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.24,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 42,
+   "name": "Arsenal",
+   "lc": "ING",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 1.82,
+     "son5": 1.6,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.0,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.05,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 50,
+   "name": "Manchester City",
+   "lc": "ING",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 1.89,
+     "son5": 1.6,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.61,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.11,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 49,
+   "name": "Chelsea",
+   "lc": "ING",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 1.68,
+     "son5": 1.2,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.71,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.13,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 34,
+   "name": "Newcastle",
+   "lc": "ING",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 1.79,
+     "son5": 1.2,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.82,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.16,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 529,
+   "name": "Barcelona",
+   "lc": "ISP",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 2.68,
+     "son5": 2.6,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.74,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.21,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 541,
+   "name": "Real Madrid",
+   "lc": "ISP",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 2.05,
+     "son5": 2.4,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.61,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.37,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 530,
+   "name": "Atletico Madrid",
+   "lc": "ISP",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 1.79,
+     "son5": 2.4,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.05,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.18,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 531,
+   "name": "Athletic Club",
+   "lc": "ISP",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 1.42,
+     "son5": 0.8,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.76,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.16,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 533,
+   "name": "Villarreal",
+   "lc": "ISP",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 1.87,
+     "son5": 3.0,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.63,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.18,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 492,
+   "name": "Napoli",
+   "lc": "ITA",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 1.55,
+     "son5": 1.4,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.24,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.13,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 505,
+   "name": "Inter",
+   "lc": "ITA",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 2.08,
+     "son5": 1.4,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.5,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.24,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 499,
+   "name": "Atalanta",
+   "lc": "ITA",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 2.05,
+     "son5": 2.4,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.79,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.18,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 496,
+   "name": "Juventus",
+   "lc": "ITA",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 1.53,
+     "son5": 1.8,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.87,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.16,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 497,
+   "name": "AS Roma",
+   "lc": "ITA",
+   "played": 38,
+   "stats": {
+    "gol": {
+     "sezon": 1.47,
+     "son5": 1.6,
+     "n": 38
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.76,
+     "son5": null,
+     "n": 38
+    },
+    "penalti": {
+     "sezon": 0.21,
+     "son5": null,
+     "n": 38
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 157,
+   "name": "Bayern München",
+   "lc": "ALM",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": 2.91,
+     "son5": 3.2,
+     "n": 34
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.44,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.29,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 168,
+   "name": "Bayer Leverkusen",
+   "lc": "ALM",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": 2.12,
+     "son5": 1.8,
+     "n": 34
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.85,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.18,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 169,
+   "name": "Eintracht Frankfurt",
+   "lc": "ALM",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": 2.0,
+     "son5": 2.0,
+     "n": 34
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.65,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.15,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 165,
+   "name": "Borussia Dortmund",
+   "lc": "ALM",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": 2.09,
+     "son5": 3.4,
+     "n": 34
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.26,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.18,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 160,
+   "name": "SC Freiburg",
+   "lc": "ALM",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": 1.44,
+     "son5": 1.8,
+     "n": 34
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.65,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.12,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 85,
+   "name": "Paris Saint Germain",
+   "lc": "FRA",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": 2.71,
+     "son5": 2.0,
+     "n": 34
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.09,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.21,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 81,
+   "name": "Marseille",
+   "lc": "FRA",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": 2.18,
+     "son5": 3.4,
+     "n": 34
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.06,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.29,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 91,
+   "name": "Monaco",
+   "lc": "FRA",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": 1.85,
+     "son5": 1.2,
+     "n": 34
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.88,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.21,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 84,
+   "name": "Nice",
+   "lc": "FRA",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": 1.94,
+     "son5": 2.4,
+     "n": 34
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.88,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.18,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 79,
+   "name": "Lille",
+   "lc": "FRA",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": 1.53,
+     "son5": 1.6,
+     "n": 34
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.32,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.29,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 645,
+   "name": "Galatasaray",
+   "lc": "TUR",
+   "played": 36,
+   "stats": {
+    "gol": {
+     "sezon": 2.47,
+     "son5": 2.6,
+     "n": 36
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.42,
+     "son5": null,
+     "n": 36
+    },
+    "penalti": {
+     "sezon": 0.36,
+     "son5": null,
+     "n": 36
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 611,
+   "name": "Fenerbahce",
+   "lc": "TUR",
+   "played": 36,
+   "stats": {
+    "gol": {
+     "sezon": 2.5,
+     "son5": 2.0,
+     "n": 36
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.25,
+     "son5": null,
+     "n": 36
+    },
+    "penalti": {
+     "sezon": 0.31,
+     "son5": null,
+     "n": 36
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 3603,
+   "name": "Samsunspor",
+   "lc": "TUR",
+   "played": 36,
+   "stats": {
+    "gol": {
+     "sezon": 1.53,
+     "son5": 2.0,
+     "n": 36
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.5,
+     "son5": null,
+     "n": 36
+    },
+    "penalti": {
+     "sezon": 0.19,
+     "son5": null,
+     "n": 36
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 549,
+   "name": "Besiktas",
+   "lc": "TUR",
+   "played": 36,
+   "stats": {
+    "gol": {
+     "sezon": 1.64,
+     "son5": 2.2,
+     "n": 36
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.94,
+     "son5": null,
+     "n": 36
+    },
+    "penalti": {
+     "sezon": 0.36,
+     "son5": null,
+     "n": 36
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 564,
+   "name": "Istanbul Basaksehir",
+   "lc": "TUR",
+   "played": 36,
+   "stats": {
+    "gol": {
+     "sezon": 1.67,
+     "son5": 2.0,
+     "n": 36
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.5,
+     "son5": null,
+     "n": 36
+    },
+    "penalti": {
+     "sezon": 0.36,
+     "son5": null,
+     "n": 36
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 197,
+   "name": "PSV Eindhoven",
+   "lc": "HOL",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.03,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.12,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 194,
+   "name": "Ajax",
+   "lc": "HOL",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.62,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.26,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 209,
+   "name": "Feyenoord",
+   "lc": "HOL",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.41,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.18,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 207,
+   "name": "Utrecht",
+   "lc": "HOL",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.44,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.06,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 201,
+   "name": "AZ Alkmaar",
+   "lc": "HOL",
+   "played": 36,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.78,
+     "son5": null,
+     "n": 36
+    },
+    "penalti": {
+     "sezon": 0.06,
+     "son5": null,
+     "n": 36
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 228,
+   "name": "Sporting CP",
+   "lc": "POR",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.18,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.38,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 211,
+   "name": "Benfica",
+   "lc": "POR",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.94,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.35,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 212,
+   "name": "FC Porto",
+   "lc": "POR",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.82,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.32,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 217,
+   "name": "SC Braga",
+   "lc": "POR",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.12,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.18,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 227,
+   "name": "Santa Clara",
+   "lc": "POR",
+   "played": 34,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 3.59,
+     "son5": null,
+     "n": 34
+    },
+    "penalti": {
+     "sezon": 0.12,
+     "son5": null,
+     "n": 34
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 1393,
+   "name": "Union St. Gilloise",
+   "lc": "BEL",
+   "played": 40,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.5,
+     "son5": null,
+     "n": 40
+    },
+    "penalti": {
+     "sezon": 0.3,
+     "son5": null,
+     "n": 40
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 569,
+   "name": "Club Brugge KV",
+   "lc": "BEL",
+   "played": 40,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.5,
+     "son5": null,
+     "n": 40
+    },
+    "penalti": {
+     "sezon": 0.2,
+     "son5": null,
+     "n": 40
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 742,
+   "name": "Genk",
+   "lc": "BEL",
+   "played": 40,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.57,
+     "son5": null,
+     "n": 40
+    },
+    "penalti": {
+     "sezon": 0.3,
+     "son5": null,
+     "n": 40
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 554,
+   "name": "Anderlecht",
+   "lc": "BEL",
+   "played": 40,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.77,
+     "son5": null,
+     "n": 40
+    },
+    "penalti": {
+     "sezon": 0.15,
+     "son5": null,
+     "n": 40
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 740,
+   "name": "Antwerp",
+   "lc": "BEL",
+   "played": 41,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.24,
+     "son5": null,
+     "n": 41
+    },
+    "penalti": {
+     "sezon": 0.15,
+     "son5": null,
+     "n": 41
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 63,
+   "name": "Leeds",
+   "lc": "ING2",
+   "played": 46,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.52,
+     "son5": null,
+     "n": 46
+    },
+    "penalti": {
+     "sezon": 0.09,
+     "son5": null,
+     "n": 46
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 44,
+   "name": "Burnley",
+   "lc": "ING2",
+   "played": 46,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.89,
+     "son5": null,
+     "n": 46
+    },
+    "penalti": {
+     "sezon": 0.09,
+     "son5": null,
+     "n": 46
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 62,
+   "name": "Sheffield Utd",
+   "lc": "ING2",
+   "played": 49,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.06,
+     "son5": null,
+     "n": 49
+    },
+    "penalti": {
+     "sezon": 0.12,
+     "son5": null,
+     "n": 49
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 746,
+   "name": "Sunderland",
+   "lc": "ING2",
+   "played": 49,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 2.35,
+     "son5": null,
+     "n": 49
+    },
+    "penalti": {
+     "sezon": 0.1,
+     "son5": null,
+     "n": 49
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": 1346,
+   "name": "Coventry",
+   "lc": "ING2",
+   "played": 48,
+   "stats": {
+    "gol": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "korner": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "kart": {
+     "sezon": 1.73,
+     "son5": null,
+     "n": 48
+    },
+    "penalti": {
+     "sezon": 0.08,
+     "son5": null,
+     "n": 48
+    },
+    "ofsayt": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "faul": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    },
+    "sut": {
+     "sezon": null,
+     "son5": null,
+     "n": 0
+    }
+   }
+  }
+ ]
+}
