@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#F2F4F1,#0C1611);--panel:light-dark(#FFFFFF,#13231A);--ink:light-dark(#111A14,#F2F5F1);--soft:light-dark(#4B5A50,#A9BBAE);--line:light-dark(#D9E0DA,#22382B);--acc:#F4D35E;--pitch:light-dark(#2E7D4F,#3FA36A);--chip:light-dark(#E6ECE7,#1B3024)}
+:root{color-scheme:light;--bg:#F6FAF7;--panel:#FFFFFF;--ink:#0F2A1C;--soft:#4F6B5B;--line:#DCE8E0;--acc:#F4C430;--pitch:#1E8A4C;--chip:#E5F2EA}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:560px;margin:0 auto;padding:14px 14px 32px}
@@ -15,14 +15,14 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-u
 button,select{font:inherit}
 button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .hd{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
-.hd h1{margin:0;font:800 34px/1 'Barlow Condensed',sans-serif}
-.hd h1 span{color:var(--pitch)}
+.hd h1{color:var(--pitch);margin:0;font:800 34px/1 'Barlow Condensed',sans-serif}
+.hd h1 span{color:var(--ink)}
 .upd{font-size:13px;color:var(--soft);text-align:end}
 .note{background:var(--chip);font-size:13px;border-radius:10px;padding:8px 12px;margin:0 0 12px}
 .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:none;height:44px;padding:0 16px;border-radius:999px;border:none;background:var(--chip);color:var(--ink);font:700 18px/1 'Barlow Condensed',sans-serif;cursor:pointer}
-.tab[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.tab[aria-selected=true]{background:var(--pitch);color:#fff}
 .ctl{display:flex;gap:8px;margin:10px 0 12px;flex-wrap:wrap}
 .ctl select{flex:1 1 180px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);padding:0 10px;font-weight:600}
 .seg{display:flex;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;flex:none}
@@ -102,15 +102,16 @@ function render(){
 <p class="lgavg">${info}</p>
 ${rows.length?rows.map((T,i)=>{const s=T.stats[S.id];return `<div class="row${i<3?' top':''}"><span class="rk">${i+1}</span><div><div class="tm">${esc(T.name)}</div><div class="meta">${esc(LIGS[T.lc]||T.lc)} · ${s.n} maç</div></div><div class="val num">${fmt(s.v,S.d)}${S.pct?'%':''}<small>${S.bir}</small></div><div class="bar"><i style="width:${Math.round(s.v/mx*100)}%"></i></div></div>`}).join(''):'<p class="empty">Bu istatistik için henüz veri yok. Her gün yeni maçlar ekleniyor.</p>'}
 </section>`}).join('');
- const p=$('pages');p.style.scrollBehavior='auto';p.scrollLeft=cur*(p.clientWidth+14);p.style.scrollBehavior='';
+ const p=$('pages');p.style.scrollBehavior='auto';p.scrollLeft=cur*step();p.style.scrollBehavior='';
 }
-function setTab(i){cur=i;[...$('tabs').children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));$('tabs').children[i].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})}
-function go(i){i=Math.max(0,Math.min(STATS.length-1,i));setTab(i);$('pages').children[i].scrollIntoView({block:'nearest',inline:'start',behavior:'smooth'})}
+function step(){const p=$('pages');return p.clientWidth+14}
+function setTab(i){if(i===cur&&$('tabs').children[i].getAttribute('aria-selected')==='true')return;cur=i;const t=$('tabs');[...t.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));const b=t.children[i];t.scrollTo({left:b.offsetLeft-(t.clientWidth-b.offsetWidth)/2,behavior:'smooth'})}
+function go(i){i=Math.max(0,Math.min(STATS.length-1,i));setTab(i);$('pages').scrollTo({left:i*step(),behavior:'smooth'})}
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)go([...$('tabs').children].indexOf(b))});
 $('prev').addEventListener('click',()=>go(cur-1));
 $('next').addEventListener('click',()=>go(cur+1));
 document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
-let tmr;$('pages').addEventListener('scroll',()=>{clearTimeout(tmr);tmr=setTimeout(()=>{const p=$('pages');const i=Math.round(p.scrollLeft/(p.clientWidth+14));if(i!==cur)setTab(i)},80)});
+let raf=0;$('pages').addEventListener('scroll',()=>{if(raf)return;raf=requestAnimationFrame(()=>{raf=0;const i=Math.round($('pages').scrollLeft/step());if(i!==cur&&i>=0&&i<STATS.length)setTab(i)})},{passive:true});
 $('lig').addEventListener('change',e=>{lig=e.target.value;if(D)render()});
 document.querySelectorAll('[data-o]').forEach(b=>b.addEventListener('click',()=>{ord=b.dataset.o;document.querySelectorAll('[data-o]').forEach(x=>x.setAttribute('aria-pressed',x===b));if(D)render()}));
 
