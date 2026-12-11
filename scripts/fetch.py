@@ -1,0 +1,115 @@
+# MacSira veri toplayici: her ligin ilk 5 takimi, birikimli istatistik.
+# Her calismada en fazla BUDGET istek kullanir, kaldigi yerden devam eder.
+import os, json, time, urllib.request
+from datetime import datetime, timezone
+
+KEY = os.environ["API_FOOTBALL_KEY"].strip()
+SEASON = int(os.environ.get("SEASON", "2024"))
+BUDGET = int(os.environ.get("BUDGET", "90"))
+LEAGUES = {39: "ING", 140: "ISP", 135: "ITA", 78: "ALM", 61: "FRA",
+           203: "TUR", 88: "HOL", 94: "POR", 144: "BEL", 40: "ING2"}
+CACHE, OUT = "data/cache.json", "data/stats.json"
+used = 0
+
+class Stop(Exception):
+    pass
+
+def get(path):
+    global used
+    if used >= BUDGET:
+        raise Stop("butce bitti")
+    used += 1
+    time.sleep(6.5)  # ucretsiz plan: dakikada 10 istek
+    req = urllib.request.Request("https://v3.football.api-sports.io" + path,
+                                 headers={"x-apisports-key": KEY})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        d = json.load(r)
+    if d.get("errors"):
+        raise Stop(f"API hatasi: {d['errors']}")
+    return d["response"]
+
+def num(v):
+    if v is None:
+        return 0
+    if isinstance(v, str):
+        v = v.strip("%") or 0
+    return float(v)
+
+os.makedirs("data", exist_ok=True)
+c = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
+if c.get("season") != SEASON:
+    c = {"season": SEASON, "teams": {}, "fixtures": {}, "fxstats": {}}
+T, F, S = c["teams"], c["fixtures"], c["fxstats"]
+
+try:
+    # 1) Her ligin ilk 5 takimi (puan durumu)
+    for lid, code in LEAGUES.items():
+        if any(t["lid"] == lid for t in T.values()):
+            continue
+        table = get(f"/standings?league={lid}&season={SEASON}")[0]["league"]["standings"][0]
+        for row in table[:5]:
+            T[str(row["team"]["id"])] = {"name": row["team"]["name"], "lid": lid, "lc": code}
+    # 2) Sezon toplamlari (gol, kart, penalti)
+    for tid, t in T.items():
+        if "ts" in t:
+            continue
+        s = get(f"/teams/statistics?league={t['lid']}&season={SEASON}&team={tid}")
+        cards = lambda k: sum(int(v.get("total") or 0) for v in (s["cards"][k] or {}).values())
+        t["ts"] = {"played": s["fixtures"]["played"]["total"] or 0,
+                   "yellow": cards("yellow"), "red": cards("red"),
+                   "pen": s["penalty"]["total"] or 0}
+    # 3) Bitmis lig maclari listesi
+    for tid, t in T.items():
+        if tid in F:
+            continue
+        fx = get(f"/fixtures?league={t['lid']}&season={SEASON}&team={tid}&status=FT")
+        F[tid] = sorted(({"id": x["fixture"]["id"], "date": x["fixture"]["date"],
+                          "gf": x["goals"]["home"] if x["teams"]["home"]["id"] == int(tid) else x["goals"]["away"],
+                          "ga": x["goals"]["away"] if x["teams"]["home"]["id"] == int(tid) else x["goals"]["home"]}
+                         for x in fx), key=lambda m: m["date"], reverse=True)
+    # 4) Mac istatistikleri: once her takimin en yeni maclari, sirayla
+    depth = 0
+    while True:
+        todo = [F[tid][depth]["id"] for tid in F if depth < len(F[tid]) and str(F[tid][depth]["id"]) not in S]
+        if not todo and all(depth >= len(v) for v in F.values()):
+            break
+        for fid in dict.fromkeys(todo):
+            st = get(f"/fixtures/statistics?fixture={fid}")
+            S[str(fid)] = {str(tm["team"]["id"]): {x["type"]: x["value"] for x in tm["statistics"]} for tm in st}
+        depth += 1
+except Stop as e:
+    print("Durdu:", e)
+
+json.dump(c, open(CACHE, "w"), ensure_ascii=False)
+
+# 5) Uygulamanin okuyacagi ozet dosya
+def avg(vals):
+    return round(sum(vals) / len(vals), 2) if vals else None
+
+out = []
+for tid, t in T.items():
+    ms = F.get(tid, [])
+    st = [S[str(m["id"])][tid] for m in ms if str(m["id"]) in S and tid in S[str(m["id"])]]
+    ts = t.get("ts", {})
+    p = ts.get("played") or 0
+    def pair(key):
+        v = [num(x.get(key)) for x in st]
+        return {"sezon": avg(v), "son5": avg(v[:5]), "n": len(v)}
+    cards = [num(x.get("Yellow Cards")) + num(x.get("Red Cards")) for x in st]
+    goals = [m["gf"] or 0 for m in ms]
+    out.append({"id": int(tid), "name": t["name"], "lc": t["lc"], "played": p, "stats": {
+        "gol": {"sezon": avg(goals), "son5": avg(goals[:5]), "n": len(goals)},
+        "korner": pair("Corner Kicks"),
+        "kart": {"sezon": round((ts["yellow"] + ts["red"]) / p, 2) if p else None,
+                 "son5": avg(cards[:5]), "n": p},
+        "penalti": {"sezon": round(ts["pen"] / p, 2) if p else None, "son5": None, "n": p},
+        "ofsayt": pair("Offsides"),
+        "faul": pair("Fouls"),
+        "sut": pair("Total Shots")}})
+
+total = sum(len(v) for v in F.values())
+done = sum(1 for v in F.values() for m in v if str(m["id"]) in S)
+json.dump({"season": SEASON, "updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+           "progress": {"mac_istatistik": done, "toplam": total}, "teams": out},
+          open(OUT, "w"), ensure_ascii=False, indent=1)
+print(f"Istek: {used} | takim: {len(T)} | mac istatistigi: {done}/{total}")
