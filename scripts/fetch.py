@@ -49,7 +49,7 @@ try:
         table = get(f"/standings?league={lid}&season={SEASON}")[0]["league"]["standings"][0]
         for row in table[:5]:
             T[str(row["team"]["id"])] = {"name": row["team"]["name"], "lid": lid, "lc": code}
-    # 2) Sezon toplamlari (gol, kart, penalti)
+    # 2) Sezon toplamlari (kart)
     for tid, t in T.items():
         if "ts" in t:
             continue
@@ -82,30 +82,30 @@ except Stop as e:
 
 json.dump(c, open(CACHE, "w"), ensure_ascii=False)
 
-# 5) Uygulamanin okuyacagi ozet dosya
+# 5) Uygulamanin okuyacagi ozet dosya (sezon basindan itibaren birikimli)
 def avg(vals):
     return round(sum(vals) / len(vals), 2) if vals else None
+
+def pct(flags):
+    return round(100 * sum(flags) / len(flags), 1) if flags else None
 
 out = []
 for tid, t in T.items():
     ms = F.get(tid, [])
+    sc = [m for m in ms if m["gf"] is not None and m["ga"] is not None]
     st = [S[str(m["id"])][tid] for m in ms if str(m["id"]) in S and tid in S[str(m["id"])]]
     ts = t.get("ts", {})
     p = ts.get("played") or 0
-    def pair(key):
-        v = [num(x.get(key)) for x in st]
-        return {"sezon": avg(v), "son5": avg(v[:5]), "n": len(v)}
-    cards = [num(x.get("Yellow Cards")) + num(x.get("Red Cards")) for x in st]
-    goals = [m["gf"] or 0 for m in ms]
-    out.append({"id": int(tid), "name": t["name"], "lc": t["lc"], "played": p, "stats": {
-        "gol": {"sezon": avg(goals), "son5": avg(goals[:5]), "n": len(goals)},
-        "korner": pair("Corner Kicks"),
-        "kart": {"sezon": round((ts["yellow"] + ts["red"]) / p, 2) if p else None,
-                 "son5": avg(cards[:5]), "n": p},
-        "penalti": {"sezon": round(ts["pen"] / p, 2) if p else None, "son5": None, "n": p},
-        "ofsayt": pair("Offsides"),
-        "faul": pair("Fouls"),
-        "sut": pair("Total Shots")}})
+    n = len(sc)
+    out.append({"id": int(tid), "name": t["name"], "lc": t["lc"], "played": n, "stats": {
+        "gol":    {"v": avg([m["gf"] for m in sc]), "n": n},
+        "yenen":  {"v": avg([m["ga"] for m in sc]), "n": n},
+        "korner": {"v": avg([num(x.get("Corner Kicks")) for x in st]), "n": len(st)},
+        "ofsayt": {"v": avg([num(x.get("Offsides")) for x in st]), "n": len(st)},
+        "kart":   {"v": round((ts["yellow"] + ts["red"]) / p, 2) if p else None, "n": p},
+        "kg":     {"v": pct([m["gf"] > 0 and m["ga"] > 0 for m in sc]), "n": n},
+        "ust25":  {"v": pct([m["gf"] + m["ga"] > 2.5 for m in sc]), "n": n},
+        "alt25":  {"v": pct([m["gf"] + m["ga"] < 2.5 for m in sc]), "n": n}}})
 
 total = sum(len(v) for v in F.values())
 done = sum(1 for v in F.values() for m in v if str(m["id"]) in S)
