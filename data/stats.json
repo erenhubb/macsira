@@ -1,6 +1,6 @@
 {
  "season": 2024,
- "updated": "2026-12-11T23:16+00:00",
+ "updated": "2026-12-11T23:34+00:00",
  "progress": {
   "mac_istatistik": 0,
   "toplam": 1090
@@ -13,39 +13,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 2.26,
-     "son5": 2.2,
+     "v": 2.26,
+     "n": 38
+    },
+    "yenen": {
+     "v": 1.08,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.84,
-     "son5": null,
+     "v": 1.84,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.24,
-     "son5": null,
+    "kg": {
+     "v": 60.5,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 63.2,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 36.8,
+     "n": 38
     }
    }
   },
@@ -56,39 +53,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 1.82,
-     "son5": 1.6,
+     "v": 1.82,
+     "n": 38
+    },
+    "yenen": {
+     "v": 0.89,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.0,
-     "son5": null,
+     "v": 2.0,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.05,
-     "son5": null,
+    "kg": {
+     "v": 57.9,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 44.7,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 55.3,
+     "n": 38
     }
    }
   },
@@ -99,39 +93,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 1.89,
-     "son5": 1.6,
+     "v": 1.89,
+     "n": 38
+    },
+    "yenen": {
+     "v": 1.16,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.61,
-     "son5": null,
+     "v": 1.61,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.11,
-     "son5": null,
+    "kg": {
+     "v": 55.3,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 60.5,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 39.5,
+     "n": 38
     }
    }
   },
@@ -142,39 +133,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 1.68,
-     "son5": 1.2,
+     "v": 1.68,
+     "n": 38
+    },
+    "yenen": {
+     "v": 1.13,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.71,
-     "son5": null,
+     "v": 2.71,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.13,
-     "son5": null,
+    "kg": {
+     "v": 57.9,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 55.3,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 44.7,
+     "n": 38
     }
    }
   },
@@ -185,39 +173,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 1.79,
-     "son5": 1.2,
+     "v": 1.79,
+     "n": 38
+    },
+    "yenen": {
+     "v": 1.24,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.82,
-     "son5": null,
+     "v": 1.82,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.16,
-     "son5": null,
+    "kg": {
+     "v": 50.0,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 60.5,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 39.5,
+     "n": 38
     }
    }
   },
@@ -228,39 +213,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 2.68,
-     "son5": 2.6,
+     "v": 2.68,
+     "n": 38
+    },
+    "yenen": {
+     "v": 1.03,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.74,
-     "son5": null,
+     "v": 1.74,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.21,
-     "son5": null,
+    "kg": {
+     "v": 60.5,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 71.1,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 28.9,
+     "n": 38
     }
    }
   },
@@ -271,39 +253,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 2.05,
-     "son5": 2.4,
+     "v": 2.05,
+     "n": 38
+    },
+    "yenen": {
+     "v": 1.0,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.61,
-     "son5": null,
+     "v": 1.61,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.37,
-     "son5": null,
+    "kg": {
+     "v": 55.3,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 57.9,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 42.1,
+     "n": 38
     }
    }
   },
@@ -314,39 +293,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 1.79,
-     "son5": 2.4,
+     "v": 1.79,
+     "n": 38
+    },
+    "yenen": {
+     "v": 0.79,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.05,
-     "son5": null,
+     "v": 2.05,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.18,
-     "son5": null,
+    "kg": {
+     "v": 44.7,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 44.7,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 55.3,
+     "n": 38
     }
    }
   },
@@ -357,39 +333,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 1.42,
-     "son5": 0.8,
+     "v": 1.42,
+     "n": 38
+    },
+    "yenen": {
+     "v": 0.76,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.76,
-     "son5": null,
+     "v": 1.76,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.16,
-     "son5": null,
+    "kg": {
+     "v": 50.0,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 36.8,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 63.2,
+     "n": 38
     }
    }
   },
@@ -400,39 +373,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 1.87,
-     "son5": 3.0,
+     "v": 1.87,
+     "n": 38
+    },
+    "yenen": {
+     "v": 1.34,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.63,
-     "son5": null,
+     "v": 2.63,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.18,
-     "son5": null,
+    "kg": {
+     "v": 68.4,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 65.8,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 34.2,
+     "n": 38
     }
    }
   },
@@ -443,39 +413,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 1.55,
-     "son5": 1.4,
+     "v": 1.55,
+     "n": 38
+    },
+    "yenen": {
+     "v": 0.71,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.24,
-     "son5": null,
+     "v": 1.24,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.13,
-     "son5": null,
+    "kg": {
+     "v": 42.1,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 44.7,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 55.3,
+     "n": 38
     }
    }
   },
@@ -486,39 +453,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 2.08,
-     "son5": 1.4,
+     "v": 2.08,
+     "n": 38
+    },
+    "yenen": {
+     "v": 0.92,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.5,
-     "son5": null,
+     "v": 1.5,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.24,
-     "son5": null,
+    "kg": {
+     "v": 47.4,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 55.3,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 44.7,
+     "n": 38
     }
    }
   },
@@ -529,39 +493,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 2.05,
-     "son5": 2.4,
+     "v": 2.05,
+     "n": 38
+    },
+    "yenen": {
+     "v": 0.97,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.79,
-     "son5": null,
+     "v": 1.79,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.18,
-     "son5": null,
+    "kg": {
+     "v": 50.0,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 55.3,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 44.7,
+     "n": 38
     }
    }
   },
@@ -572,39 +533,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 1.53,
-     "son5": 1.8,
+     "v": 1.53,
+     "n": 38
+    },
+    "yenen": {
+     "v": 0.92,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.87,
-     "son5": null,
+     "v": 1.87,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.16,
-     "son5": null,
+    "kg": {
+     "v": 47.4,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 42.1,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 57.9,
+     "n": 38
     }
    }
   },
@@ -615,39 +573,36 @@
    "played": 38,
    "stats": {
     "gol": {
-     "sezon": 1.47,
-     "son5": 1.6,
+     "v": 1.47,
+     "n": 38
+    },
+    "yenen": {
+     "v": 0.92,
      "n": 38
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.76,
-     "son5": null,
+     "v": 1.76,
      "n": 38
     },
-    "penalti": {
-     "sezon": 0.21,
-     "son5": null,
+    "kg": {
+     "v": 47.4,
      "n": 38
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 39.5,
+     "n": 38
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 60.5,
+     "n": 38
     }
    }
   },
@@ -658,39 +613,36 @@
    "played": 34,
    "stats": {
     "gol": {
-     "sezon": 2.91,
-     "son5": 3.2,
+     "v": 2.91,
+     "n": 34
+    },
+    "yenen": {
+     "v": 0.94,
      "n": 34
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.44,
-     "son5": null,
+     "v": 1.44,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.29,
-     "son5": null,
+    "kg": {
+     "v": 52.9,
      "n": 34
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 76.5,
+     "n": 34
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 23.5,
+     "n": 34
     }
    }
   },
@@ -701,39 +653,36 @@
    "played": 34,
    "stats": {
     "gol": {
-     "sezon": 2.12,
-     "son5": 1.8,
+     "v": 2.12,
+     "n": 34
+    },
+    "yenen": {
+     "v": 1.26,
      "n": 34
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.85,
-     "son5": null,
+     "v": 1.85,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.18,
-     "son5": null,
+    "kg": {
+     "v": 70.6,
      "n": 34
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 61.8,
+     "n": 34
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 38.2,
+     "n": 34
     }
    }
   },
@@ -744,39 +693,36 @@
    "played": 34,
    "stats": {
     "gol": {
-     "sezon": 2.0,
-     "son5": 2.0,
+     "v": 2.0,
+     "n": 34
+    },
+    "yenen": {
+     "v": 1.35,
      "n": 34
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.65,
-     "son5": null,
+     "v": 1.65,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.15,
-     "son5": null,
+    "kg": {
+     "v": 64.7,
      "n": 34
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 64.7,
+     "n": 34
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 35.3,
+     "n": 34
     }
    }
   },
@@ -787,39 +733,36 @@
    "played": 34,
    "stats": {
     "gol": {
-     "sezon": 2.09,
-     "son5": 3.4,
+     "v": 2.09,
+     "n": 34
+    },
+    "yenen": {
+     "v": 1.5,
      "n": 34
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.26,
-     "son5": null,
+     "v": 2.26,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.18,
-     "son5": null,
+    "kg": {
+     "v": 67.6,
      "n": 34
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 70.6,
+     "n": 34
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 29.4,
+     "n": 34
     }
    }
   },
@@ -830,39 +773,36 @@
    "played": 34,
    "stats": {
     "gol": {
-     "sezon": 1.44,
-     "son5": 1.8,
+     "v": 1.44,
+     "n": 34
+    },
+    "yenen": {
+     "v": 1.56,
      "n": 34
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.65,
-     "son5": null,
+     "v": 1.65,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.12,
-     "son5": null,
+    "kg": {
+     "v": 55.9,
      "n": 34
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 67.6,
+     "n": 34
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 32.4,
+     "n": 34
     }
    }
   },
@@ -873,39 +813,36 @@
    "played": 34,
    "stats": {
     "gol": {
-     "sezon": 2.71,
-     "son5": 2.0,
+     "v": 2.71,
+     "n": 34
+    },
+    "yenen": {
+     "v": 1.03,
      "n": 34
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.09,
-     "son5": null,
+     "v": 1.09,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.21,
-     "son5": null,
+    "kg": {
+     "v": 79.4,
      "n": 34
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 73.5,
+     "n": 34
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 26.5,
+     "n": 34
     }
    }
   },
@@ -916,39 +853,36 @@
    "played": 34,
    "stats": {
     "gol": {
-     "sezon": 2.18,
-     "son5": 3.4,
+     "v": 2.18,
+     "n": 34
+    },
+    "yenen": {
+     "v": 1.38,
      "n": 34
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.06,
-     "son5": null,
+     "v": 2.06,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.29,
-     "son5": null,
+    "kg": {
+     "v": 67.6,
      "n": 34
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 67.6,
+     "n": 34
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 32.4,
+     "n": 34
     }
    }
   },
@@ -959,39 +893,36 @@
    "played": 34,
    "stats": {
     "gol": {
-     "sezon": 1.85,
-     "son5": 1.2,
+     "v": 1.85,
+     "n": 34
+    },
+    "yenen": {
+     "v": 1.21,
      "n": 34
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.88,
-     "son5": null,
+     "v": 1.88,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.21,
-     "son5": null,
+    "kg": {
+     "v": 61.8,
      "n": 34
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 64.7,
+     "n": 34
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 35.3,
+     "n": 34
     }
    }
   },
@@ -1002,39 +933,36 @@
    "played": 34,
    "stats": {
     "gol": {
-     "sezon": 1.94,
-     "son5": 2.4,
+     "v": 1.94,
+     "n": 34
+    },
+    "yenen": {
+     "v": 1.21,
      "n": 34
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.88,
-     "son5": null,
+     "v": 1.88,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.18,
-     "son5": null,
+    "kg": {
+     "v": 67.6,
      "n": 34
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 58.8,
+     "n": 34
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 41.2,
+     "n": 34
     }
    }
   },
@@ -1045,39 +973,36 @@
    "played": 34,
    "stats": {
     "gol": {
-     "sezon": 1.53,
-     "son5": 1.6,
+     "v": 1.53,
+     "n": 34
+    },
+    "yenen": {
+     "v": 1.06,
      "n": 34
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.32,
-     "son5": null,
+     "v": 2.32,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.29,
-     "son5": null,
+    "kg": {
+     "v": 58.8,
      "n": 34
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 50.0,
+     "n": 34
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 50.0,
+     "n": 34
     }
    }
   },
@@ -1088,39 +1013,36 @@
    "played": 36,
    "stats": {
     "gol": {
-     "sezon": 2.47,
-     "son5": 2.6,
+     "v": 2.47,
+     "n": 36
+    },
+    "yenen": {
+     "v": 0.86,
      "n": 36
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.42,
-     "son5": null,
+     "v": 2.42,
      "n": 36
     },
-    "penalti": {
-     "sezon": 0.36,
-     "son5": null,
+    "kg": {
+     "v": 58.3,
      "n": 36
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 66.7,
+     "n": 36
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 33.3,
+     "n": 36
     }
    }
   },
@@ -1131,39 +1053,36 @@
    "played": 36,
    "stats": {
     "gol": {
-     "sezon": 2.5,
-     "son5": 2.0,
+     "v": 2.5,
+     "n": 36
+    },
+    "yenen": {
+     "v": 1.08,
      "n": 36
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.25,
-     "son5": null,
+     "v": 2.25,
      "n": 36
     },
-    "penalti": {
-     "sezon": 0.31,
-     "son5": null,
+    "kg": {
+     "v": 61.1,
      "n": 36
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 72.2,
+     "n": 36
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 27.8,
+     "n": 36
     }
    }
   },
@@ -1174,39 +1093,36 @@
    "played": 36,
    "stats": {
     "gol": {
-     "sezon": 1.53,
-     "son5": 2.0,
+     "v": 1.53,
+     "n": 36
+    },
+    "yenen": {
+     "v": 1.14,
      "n": 36
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.5,
-     "son5": null,
+     "v": 2.5,
      "n": 36
     },
-    "penalti": {
-     "sezon": 0.19,
-     "son5": null,
+    "kg": {
+     "v": 41.7,
      "n": 36
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 52.8,
+     "n": 36
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 47.2,
+     "n": 36
     }
    }
   },
@@ -1217,39 +1133,36 @@
    "played": 36,
    "stats": {
     "gol": {
-     "sezon": 1.64,
-     "son5": 2.2,
+     "v": 1.64,
+     "n": 36
+    },
+    "yenen": {
+     "v": 1.0,
      "n": 36
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.94,
-     "son5": null,
+     "v": 1.94,
      "n": 36
     },
-    "penalti": {
-     "sezon": 0.36,
-     "son5": null,
+    "kg": {
+     "v": 63.9,
      "n": 36
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 44.4,
+     "n": 36
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 55.6,
+     "n": 36
     }
    }
   },
@@ -1260,39 +1173,36 @@
    "played": 36,
    "stats": {
     "gol": {
-     "sezon": 1.67,
-     "son5": 2.0,
+     "v": 1.67,
+     "n": 36
+    },
+    "yenen": {
+     "v": 1.56,
      "n": 36
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.5,
-     "son5": null,
+     "v": 2.5,
      "n": 36
     },
-    "penalti": {
-     "sezon": 0.36,
-     "son5": null,
+    "kg": {
+     "v": 55.6,
      "n": 36
     },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "ust25": {
+     "v": 58.3,
+     "n": 36
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
-    },
-    "sut": {
-     "sezon": null,
-     "son5": null,
-     "n": 0
+    "alt25": {
+     "v": 41.7,
+     "n": 36
     }
    }
   },
@@ -1300,41 +1210,38 @@
    "id": 197,
    "name": "PSV Eindhoven",
    "lc": "HOL",
-   "played": 34,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.03,
-     "son5": null,
+     "v": 1.03,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.12,
-     "son5": null,
-     "n": 34
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1343,41 +1250,38 @@
    "id": 194,
    "name": "Ajax",
    "lc": "HOL",
-   "played": 34,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.62,
-     "son5": null,
+     "v": 1.62,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.26,
-     "son5": null,
-     "n": 34
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1386,41 +1290,38 @@
    "id": 209,
    "name": "Feyenoord",
    "lc": "HOL",
-   "played": 34,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.41,
-     "son5": null,
+     "v": 1.41,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.18,
-     "son5": null,
-     "n": 34
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1429,41 +1330,38 @@
    "id": 207,
    "name": "Utrecht",
    "lc": "HOL",
-   "played": 34,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.44,
-     "son5": null,
+     "v": 1.44,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.06,
-     "son5": null,
-     "n": 34
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1472,41 +1370,38 @@
    "id": 201,
    "name": "AZ Alkmaar",
    "lc": "HOL",
-   "played": 36,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.78,
-     "son5": null,
+     "v": 1.78,
      "n": 36
     },
-    "penalti": {
-     "sezon": 0.06,
-     "son5": null,
-     "n": 36
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1515,41 +1410,38 @@
    "id": 228,
    "name": "Sporting CP",
    "lc": "POR",
-   "played": 34,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.18,
-     "son5": null,
+     "v": 2.18,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.38,
-     "son5": null,
-     "n": 34
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1558,41 +1450,38 @@
    "id": 211,
    "name": "Benfica",
    "lc": "POR",
-   "played": 34,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.94,
-     "son5": null,
+     "v": 1.94,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.35,
-     "son5": null,
-     "n": 34
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1601,41 +1490,38 @@
    "id": 212,
    "name": "FC Porto",
    "lc": "POR",
-   "played": 34,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.82,
-     "son5": null,
+     "v": 2.82,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.32,
-     "son5": null,
-     "n": 34
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1644,41 +1530,38 @@
    "id": 217,
    "name": "SC Braga",
    "lc": "POR",
-   "played": 34,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.12,
-     "son5": null,
+     "v": 2.12,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.18,
-     "son5": null,
-     "n": 34
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1687,41 +1570,38 @@
    "id": 227,
    "name": "Santa Clara",
    "lc": "POR",
-   "played": 34,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 3.59,
-     "son5": null,
+     "v": 3.59,
      "n": 34
     },
-    "penalti": {
-     "sezon": 0.12,
-     "son5": null,
-     "n": 34
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1730,41 +1610,38 @@
    "id": 1393,
    "name": "Union St. Gilloise",
    "lc": "BEL",
-   "played": 40,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.5,
-     "son5": null,
+     "v": 2.5,
      "n": 40
     },
-    "penalti": {
-     "sezon": 0.3,
-     "son5": null,
-     "n": 40
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1773,41 +1650,38 @@
    "id": 569,
    "name": "Club Brugge KV",
    "lc": "BEL",
-   "played": 40,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.5,
-     "son5": null,
+     "v": 1.5,
      "n": 40
     },
-    "penalti": {
-     "sezon": 0.2,
-     "son5": null,
-     "n": 40
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1816,41 +1690,38 @@
    "id": 742,
    "name": "Genk",
    "lc": "BEL",
-   "played": 40,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.57,
-     "son5": null,
+     "v": 1.57,
      "n": 40
     },
-    "penalti": {
-     "sezon": 0.3,
-     "son5": null,
-     "n": 40
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1859,41 +1730,38 @@
    "id": 554,
    "name": "Anderlecht",
    "lc": "BEL",
-   "played": 40,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.77,
-     "son5": null,
+     "v": 1.77,
      "n": 40
     },
-    "penalti": {
-     "sezon": 0.15,
-     "son5": null,
-     "n": 40
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1902,41 +1770,38 @@
    "id": 740,
    "name": "Antwerp",
    "lc": "BEL",
-   "played": 41,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.24,
-     "son5": null,
+     "v": 2.24,
      "n": 41
     },
-    "penalti": {
-     "sezon": 0.15,
-     "son5": null,
-     "n": 41
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1945,41 +1810,38 @@
    "id": 63,
    "name": "Leeds",
    "lc": "ING2",
-   "played": 46,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.52,
-     "son5": null,
+     "v": 1.52,
      "n": 46
     },
-    "penalti": {
-     "sezon": 0.09,
-     "son5": null,
-     "n": 46
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -1988,41 +1850,38 @@
    "id": 44,
    "name": "Burnley",
    "lc": "ING2",
-   "played": 46,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.89,
-     "son5": null,
+     "v": 1.89,
      "n": 46
     },
-    "penalti": {
-     "sezon": 0.09,
-     "son5": null,
-     "n": 46
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -2031,41 +1890,38 @@
    "id": 62,
    "name": "Sheffield Utd",
    "lc": "ING2",
-   "played": 49,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.06,
-     "son5": null,
+     "v": 2.06,
      "n": 49
     },
-    "penalti": {
-     "sezon": 0.12,
-     "son5": null,
-     "n": 49
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -2074,41 +1930,38 @@
    "id": 746,
    "name": "Sunderland",
    "lc": "ING2",
-   "played": 49,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 2.35,
-     "son5": null,
+     "v": 2.35,
      "n": 49
     },
-    "penalti": {
-     "sezon": 0.1,
-     "son5": null,
-     "n": 49
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
@@ -2117,41 +1970,38 @@
    "id": 1346,
    "name": "Coventry",
    "lc": "ING2",
-   "played": 48,
+   "played": 0,
    "stats": {
     "gol": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "yenen": {
+     "v": null,
      "n": 0
     },
     "korner": {
-     "sezon": null,
-     "son5": null,
+     "v": null,
+     "n": 0
+    },
+    "ofsayt": {
+     "v": null,
      "n": 0
     },
     "kart": {
-     "sezon": 1.73,
-     "son5": null,
+     "v": 1.73,
      "n": 48
     },
-    "penalti": {
-     "sezon": 0.08,
-     "son5": null,
-     "n": 48
-    },
-    "ofsayt": {
-     "sezon": null,
-     "son5": null,
+    "kg": {
+     "v": null,
      "n": 0
     },
-    "faul": {
-     "sezon": null,
-     "son5": null,
+    "ust25": {
+     "v": null,
      "n": 0
     },
-    "sut": {
-     "sezon": null,
-     "son5": null,
+    "alt25": {
+     "v": null,
      "n": 0
     }
    }
