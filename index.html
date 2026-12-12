@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>maconu – takım istatistik sıralaması</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -50,6 +50,26 @@ button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-o
 .nav{display:flex;gap:10px;margin-top:12px}
 .nav button{flex:1;height:48px;border-radius:14px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:700 18px/1 'Barlow Condensed',sans-serif;cursor:pointer}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+:root[data-theme=dark]{color-scheme:dark;--bg:#0C1611;--panel:#13231A;--ink:#EEF5F0;--soft:#A3B8AA;--line:#22382B;--pitch:#3FB06E;--chip:#1B3024}
+.wrap{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:color-mix(in srgb,var(--panel) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+.bnav ul{list-style:none;margin:0 auto;padding:0;max-width:560px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.bnav button{width:100%;min-height:56px;border:none;background:transparent;color:var(--soft);font:600 12px/1.2 Inter,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;border-radius:12px}
+.bnav button svg{width:24px;height:24px}
+.bnav button[aria-current=page]{color:var(--pitch)}
+.bnav button.pro{color:#B8860B}
+.sheet{position:fixed;inset:0;z-index:9;background:rgb(0 0 0 / .45);display:none;align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.sheet>div{width:100%;max-width:560px;background:var(--panel);color:var(--ink);border-radius:22px 22px 0 0;padding:20px 18px calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px}
+.sheet h2{margin:0;font:800 28px/1 'Barlow Condensed',sans-serif}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-weight:600}
+.opt small{display:block;color:var(--soft);font-weight:400;font-size:13px}
+.sw{width:56px;height:32px;border-radius:999px;border:none;background:var(--line);position:relative;flex:none;cursor:pointer}
+.sw::after{content:'';position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .15s}
+.sw[aria-checked=true]{background:var(--pitch)}.sw[aria-checked=true]::after{left:28px}
+.soon{font-size:12px;font-weight:700;color:var(--soft);background:var(--chip);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.close{height:48px;border-radius:14px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:700 18px/1 'Barlow Condensed',sans-serif;cursor:pointer}
 </style>
 </head>
 <body>
@@ -67,6 +87,31 @@ button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-o
 <main class="pages" id="pages"></main>
 <div class="nav"><button type="button" id="prev">‹ Önceki</button><button type="button" id="next">Sonraki ›</button></div>
 </div>
+<nav class="bnav" aria-label="Ana menü"><ul>
+<li><button type="button" data-s="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Sıralama</button></li>
+<li><button type="button" data-s="ayar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Ayarlar</button></li>
+<li><button type="button" class="pro" data-s="pro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></svg>Premium</button></li>
+<li><button type="button" data-s="hesap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Hesap</button></li>
+</ul></nav>
+<div class="sheet" id="sh-ayar" role="dialog" aria-modal="true" aria-label="Ayarlar"><div>
+<h2>Ayarlar</h2>
+<div class="opt"><span>Koyu tema<small>Gece gözü yormaz</small></span><button class="sw" id="dark" type="button" role="switch" aria-checked="false" aria-label="Koyu tema"></button></div>
+<div class="opt"><span>Bildirimler<small>Veriler güncellenince haber ver</small></span><span class="soon">Yakında</span></div>
+<div class="opt"><span>Favori takımlar<small>Takımlarını en üstte gör</small></span><span class="soon">Yakında</span></div>
+<button class="close" type="button" data-close>Kapat</button>
+</div></div>
+<div class="sheet" id="sh-pro" role="dialog" aria-modal="true" aria-label="Premium"><div>
+<h2>Premium</h2>
+<div class="opt"><span>Reklamsız kullanım</span><span class="soon">Yakında</span></div>
+<div class="opt"><span>Form sıralaması (son 5 maç)</span><span class="soon">Yakında</span></div>
+<div class="opt"><span>Daha fazla lig ve takım</span><span class="soon">Yakında</span></div>
+<button class="close" type="button" data-close>Kapat</button>
+</div></div>
+<div class="sheet" id="sh-hesap" role="dialog" aria-modal="true" aria-label="Hesap"><div>
+<h2>Hesap</h2>
+<div class="opt"><span>Giriş yap / Kayıt ol<small>Ayarların ve favorilerin her cihazda</small></span><span class="soon">Yakında</span></div>
+<button class="close" type="button" data-close>Kapat</button>
+</div></div>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -114,6 +159,16 @@ document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if
 let raf=0;$('pages').addEventListener('scroll',()=>{if(raf)return;raf=requestAnimationFrame(()=>{raf=0;const i=Math.round($('pages').scrollLeft/step());if(i!==cur&&i>=0&&i<STATS.length)setTab(i)})},{passive:true});
 $('lig').addEventListener('change',e=>{lig=e.target.value;if(D)render()});
 document.querySelectorAll('[data-o]').forEach(b=>b.addEventListener('click',()=>{ord=b.dataset.o;document.querySelectorAll('[data-o]').forEach(x=>x.setAttribute('aria-pressed',x===b));if(D)render()}));
+
+const nav=document.querySelector('.bnav');
+const openS=k=>{document.querySelectorAll('.sheet').forEach(x=>x.classList.toggle('on',x.id==='sh-'+k));nav.querySelectorAll('button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.s===k||(k==='home'&&b.dataset.s==='home')));if(k!=='home'){const c=document.querySelector('#sh-'+k+' [data-close]');c&&c.focus()}};
+nav.addEventListener('click',e=>{const b=e.target.closest('button');if(b)openS(b.dataset.s)});
+document.querySelectorAll('.sheet').forEach(x=>x.addEventListener('click',e=>{if(e.target===x||e.target.closest('[data-close]'))openS('home')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')openS('home')});
+nav.querySelectorAll('button').forEach(b=>{if(b.dataset.s==='home')b.setAttribute('aria-current','page')});
+const setDark=on=>{document.documentElement.dataset.theme=on?'dark':'light';$('dark').setAttribute('aria-checked',on);try{localStorage.setItem('maconu-tema',on?'dark':'light')}catch(e){}};
+$('dark').addEventListener('click',()=>setDark($('dark').getAttribute('aria-checked')!=='true'));
+try{if(localStorage.getItem('maconu-tema')==='dark')setDark(true)}catch(e){}
 
 fetch('data/stats.json?'+Date.now()).then(r=>r.json()).then(d=>{
  D=d;
