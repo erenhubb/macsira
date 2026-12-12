@@ -118,6 +118,7 @@ for tid, t in T.items():
         "korner": {"v": avg([num(x.get("Corner Kicks")) for x in st]), "n": len(st)},
         "ofsayt": {"v": avg([num(x.get("Offsides")) for x in st]), "n": len(st)},
         "kart":   {"v": round((ts["yellow"] + ts["red"]) / p, 2) if p else None, "n": p},
+        "penalti": {"v": round(ts["pen"] / p, 2) if p else None, "n": p},
         "kg":     {"v": pct([m["gf"] > 0 and m["ga"] > 0 for m in sc]), "n": n},
         "ust25":  {"v": pct([m["gf"] + m["ga"] > 2.5 for m in sc]), "n": n},
         "alt25":  {"v": pct([m["gf"] + m["ga"] < 2.5 for m in sc]), "n": n}},
