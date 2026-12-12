@@ -77,6 +77,37 @@ button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-o
 html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
 .sheet:not(.up){background:rgb(0 0 0 / 0)}
 @media (prefers-reduced-motion:reduce){.sheet>div,.sheet{transition:none}}
+
+.row[data-id]{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.row[data-id]:active{background:var(--chip)}
+.tp{position:fixed;inset:0;z-index:8;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;display:none}
+.tp.on{display:block}
+.tp .in{max-width:560px;margin:0 auto;padding:12px 14px calc(110px + env(safe-area-inset-bottom))}
+.tph{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.back{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font-size:22px;cursor:pointer;flex:none}
+.tph h2{margin:0;font:800 30px/1.05 'Barlow Condensed',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tph small{display:block;color:var(--soft);font-size:13px}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.sum div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:10px 6px;text-align:center}
+.sum b{display:block;font:800 28px/1 'Barlow Condensed',sans-serif}
+.sum span{font-size:12px;color:var(--soft);font-weight:600}
+.sum em{display:block;font-style:normal;font-size:11.5px;color:var(--soft);margin-top:3px}
+.ml{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:4px 10px}
+.ml h3{margin:10px 2px 6px;font:700 13px/1 Inter,sans-serif;color:var(--soft);display:flex;justify-content:space-between}
+.mt{border-top:1px solid var(--line);padding:8px 0 10px}
+.md{font-size:11.5px;color:var(--soft);text-align:center;margin-bottom:4px}
+.mr{display:grid;grid-template-columns:26px minmax(0,1fr) 62px minmax(0,1fr) 26px;align-items:center;gap:6px}
+.mr .c{font:700 15px/1 'Barlow Condensed',sans-serif;color:var(--soft);text-align:center;background:var(--chip);border-radius:7px;padding:5px 0}
+.mr .n{font-weight:600;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mr .n.hm{text-align:right}
+.mr .n.me{font-weight:800}
+.mr .s{font:800 21px/1 'Barlow Condensed',sans-serif;text-align:center;border-radius:9px;padding:5px 0;background:var(--chip)}
+.mr .s.W{background:var(--pitch);color:#fff}.mr .s.L{background:#C8463D;color:#fff}
+.ad{position:fixed;inset:0;z-index:30;background:rgb(0 0 0 / .8);display:none;align-items:center;justify-content:center;padding:24px}
+.ad.on{display:flex}
+.ad>div{width:100%;max-width:400px;aspect-ratio:3/4;background:var(--panel);color:var(--soft);border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:relative;font-weight:700}
+.ad button{position:absolute;top:12px;right:12px;height:36px;min-width:36px;padding:0 12px;border-radius:999px;border:none;background:var(--chip);color:var(--ink);font-weight:700;cursor:pointer}
+.ad button:disabled{opacity:.6;cursor:default}
 </style>
 </head>
 <body>
@@ -118,6 +149,12 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
 <h2>Hesap</h2>
 <div class="opt"><span>Giriş yap / Kayıt ol<small>Ayarların ve favorilerin her cihazda</small></span><span class="soon">Yakında</span></div>
 </div></div>
+<div class="tp" id="tp" role="dialog" aria-modal="true" aria-labelledby="tpn"><div class="in">
+<div class="tph"><button class="back" id="tpback" type="button" aria-label="Geri">‹</button><div style="min-width:0"><h2 id="tpn"></h2><small id="tpl"></small></div></div>
+<div class="sum" id="tps"></div>
+<div class="ml" id="tpm"></div>
+</div></div>
+<div class="ad" id="ad" role="dialog" aria-modal="true" aria-label="Reklam"><div><button type="button" id="adx" disabled>3</button><span style="font-size:13px;letter-spacing:.1em">REKLAM</span><span style="font-weight:400;font-size:13px">Burada tam ekran reklam görünecek</span></div></div>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -151,7 +188,7 @@ function render(){
   return `<section class="page" role="tabpanel" aria-label="${S.ad}">
 <div class="ph"><h2>${S.ad}</h2><small>Sezon ortalaması · ${ord==='desc'?'en çok':'en az'}</small></div>
 <p class="lgavg">${info}</p>
-${rows.length?rows.map((T,i)=>{const s=T.stats[S.id];return `<div class="row${i<3?' top':''}"><span class="rk">${i+1}</span><div><div class="tm">${esc(T.name)}</div><div class="meta">${esc(LIGS[T.lc]||T.lc)} · ${s.n} maç</div></div><div class="val num">${fmt(s.v,S.d)}${S.pct?'%':''}<small>${S.bir}</small></div><div class="bar"><i style="width:${Math.round(s.v/mx*100)}%"></i></div></div>`}).join(''):'<p class="empty">Bu istatistik için henüz veri yok. Her gün yeni maçlar ekleniyor.</p>'}
+${rows.length?rows.map((T,i)=>{const s=T.stats[S.id];return `<div class="row${i<3?' top':''}" data-id="${T.id}" role="button" tabindex="0"><span class="rk">${i+1}</span><div><div class="tm">${esc(T.name)}</div><div class="meta">${esc(LIGS[T.lc]||T.lc)} · ${s.n} maç</div></div><div class="val num">${fmt(s.v,S.d)}${S.pct?'%':''}<small>${S.bir}</small></div><div class="bar"><i style="width:${Math.round(s.v/mx*100)}%"></i></div></div>`}).join(''):'<p class="empty">Bu istatistik için henüz veri yok. Her gün yeni maçlar ekleniyor.</p>'}
 </section>`}).join('');
  const p=$('pages');p.style.scrollBehavior='auto';p.scrollLeft=cur*step();p.style.scrollBehavior='';
 }
@@ -175,7 +212,7 @@ const openS=k=>{
  nav.querySelectorAll('button').forEach(b=>b.dataset.s===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
  document.querySelectorAll('.sheet.on').forEach(x=>{if(x.id!=='sh-'+k){x.classList.remove('up');x.firstElementChild.style.transform='';setTimeout(()=>{if(!x.classList.contains('up'))x.classList.remove('on')},260)}});
  openK=k;
- lockScroll(k!=='home');
+ lockScroll(k!=='home'||tpOpen);
  if(k!=='home'){const x=$('sh-'+k);x.classList.add('on');x.offsetWidth;x.classList.add('up');x.firstElementChild.focus({preventScroll:true})}
 };
 nav.addEventListener('click',e=>{const b=e.target.closest('button');if(b)openS(b.dataset.s)});
@@ -198,6 +235,47 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')openS('home')});
 const setDark=on=>{document.documentElement.dataset.theme=on?'dark':'light';$('dark').setAttribute('aria-checked',on);try{localStorage.setItem('maconu-tema',on?'dark':'light')}catch(e){}};
 $('dark').addEventListener('click',()=>setDark($('dark').getAttribute('aria-checked')!=='true'));
 try{if(localStorage.getItem('maconu-tema')==='dark')setDark(true)}catch(e){}
+
+// --- Takim sayfasi ---
+let taps=0,tpOpen=false;
+const tdate=d=>new Date(d+'T12:00:00').toLocaleDateString('tr-TR',{day:'numeric',month:'short'});
+function showTeam(id){
+ const T=D.teams.find(x=>x.id===id);if(!T)return;
+ $('tpn').textContent=T.name;$('tpl').textContent=LIGS[T.lc]||T.lc;
+ const L=(T.son10||[]).filter(m=>m.hg!=null&&m.ag!=null);
+ const n=L.length;
+ const ust=L.filter(m=>m.hg+m.ag>2.5).length, kg=L.filter(m=>m.hg>0&&m.ag>0).length;
+ const cs=L.filter(m=>m.hc!=null).map(m=>m.h===T.name?m.hc:m.ac);
+ const sv=k=>T.stats[k]&&T.stats[k].v!=null?T.stats[k].v:null;
+ $('tps').innerHTML=n?`<div><b class="num">${ust}/${n}</b><span>2.5 Üst</span><em>Sezon %${sv('ust25')!=null?fmt(sv('ust25'),0):'–'}</em></div>
+<div><b class="num">${kg}/${n}</b><span>KG Var</span><em>Sezon %${sv('kg')!=null?fmt(sv('kg'),0):'–'}</em></div>
+<div><b class="num">${cs.length?fmt(cs.reduce((a,b)=>a+b,0)/cs.length,1):'–'}</b><span>Korner ort.</span><em>Sezon ${sv('korner')!=null?fmt(sv('korner'),1):'–'}</em></div>`:'';
+ $('tpm').innerHTML=n?`<h3><span>Son ${n} maç</span><span>⚑ = korner</span></h3>`+L.map(m=>{
+  const me=m.h===T.name, gf=me?m.hg:m.ag, ga=me?m.ag:m.hg, r=gf>ga?'W':gf<ga?'L':'D';
+  const c=v=>v==null?'–':v;
+  return `<div class="mt"><div class="md">${tdate(m.d)}</div><div class="mr">
+<span class="c num" title="Korner">${c(m.hc)}</span><span class="n hm${me?' me':''}">${esc(m.h)}</span>
+<span class="s num ${r}">${m.hg} - ${m.ag}</span>
+<span class="n${me?'':' me'}">${esc(m.a)}</span><span class="c num" title="Korner">${c(m.ac)}</span></div></div>`}).join('')
+ :'<p class="empty">Bu takımın maç listesi bir sonraki günlük güncellemeyle gelecek.</p>';
+ $('tp').scrollTop=0;$('tp').classList.add('on');
+ if(!tpOpen){tpOpen=true;lockScroll(true);try{history.pushState({tp:1},'')}catch(e){}}
+ $('tpback').focus({preventScroll:true});
+}
+function closeTeam(fromPop){if(!tpOpen)return;tpOpen=false;$('tp').classList.remove('on');lockScroll(false);if(!fromPop){try{history.back()}catch(e){}}}
+function openTeam(id){
+ taps++;
+ if(taps%3===0){
+  const ad=$('ad'),x=$('adx');let k=3;ad.classList.add('on');x.disabled=true;x.textContent=k;
+  const t=setInterval(()=>{k--;if(k>0)x.textContent=k;else{clearInterval(t);x.disabled=false;x.textContent='Geç ✕';x.focus()}},1000);
+  x.onclick=()=>{ad.classList.remove('on');showTeam(id)};
+ } else showTeam(id);
+}
+$('pages').addEventListener('click',e=>{const r=e.target.closest('.row[data-id]');if(r)openTeam(+r.dataset.id)});
+$('pages').addEventListener('keydown',e=>{const r=e.target.closest('.row[data-id]');if(r&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openTeam(+r.dataset.id)}});
+$('tpback').addEventListener('click',()=>closeTeam(false));
+addEventListener('popstate',()=>closeTeam(true));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tpOpen&&!$('ad').classList.contains('on'))closeTeam(false)});
 
 fetch('data/stats.json?'+Date.now()).then(r=>r.json()).then(d=>{
  D=d;
