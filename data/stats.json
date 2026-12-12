@@ -1,6 +1,6 @@
 {
  "season": 2024,
- "updated": "2026-12-12T07:50+00:00",
+ "updated": "2026-12-12T10:05+00:00",
  "progress": {
   "mac_istatistik": 81,
   "toplam": 1869
@@ -32,6 +32,10 @@
      "v": 1.84,
      "n": 38
     },
+    "penalti": {
+     "v": 0.24,
+     "n": 38
+    },
     "kg": {
      "v": 60.5,
      "n": 38
@@ -44,7 +48,99 @@
      "v": 36.8,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Liverpool",
+     "a": "Crystal Palace",
+     "hg": 1,
+     "ag": 1,
+     "hc": 11,
+     "ac": 0
+    },
+    {
+     "d": "2025-05-19",
+     "h": "Brighton",
+     "a": "Liverpool",
+     "hg": 3,
+     "ag": 2,
+     "hc": 3,
+     "ac": 3
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Liverpool",
+     "a": "Arsenal",
+     "hg": 2,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-04",
+     "h": "Chelsea",
+     "a": "Liverpool",
+     "hg": 3,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-27",
+     "h": "Liverpool",
+     "a": "Tottenham",
+     "hg": 5,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-20",
+     "h": "Leicester",
+     "a": "Liverpool",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-13",
+     "h": "Liverpool",
+     "a": "West Ham",
+     "hg": 2,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-06",
+     "h": "Fulham",
+     "a": "Liverpool",
+     "hg": 3,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-02",
+     "h": "Liverpool",
+     "a": "Everton",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-08",
+     "h": "Liverpool",
+     "a": "Southampton",
+     "hg": 3,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 42,
@@ -72,6 +168,10 @@
      "v": 2.0,
      "n": 38
     },
+    "penalti": {
+     "v": 0.05,
+     "n": 38
+    },
     "kg": {
      "v": 57.9,
      "n": 38
@@ -84,7 +184,99 @@
      "v": 55.3,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Southampton",
+     "a": "Arsenal",
+     "hg": 1,
+     "ag": 2,
+     "hc": 5,
+     "ac": 8
+    },
+    {
+     "d": "2025-05-18",
+     "h": "Arsenal",
+     "a": "Newcastle",
+     "hg": 1,
+     "ag": 0,
+     "hc": 10,
+     "ac": 7
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Liverpool",
+     "a": "Arsenal",
+     "hg": 2,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-03",
+     "h": "Arsenal",
+     "a": "Bournemouth",
+     "hg": 1,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-23",
+     "h": "Arsenal",
+     "a": "Crystal Palace",
+     "hg": 2,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-20",
+     "h": "Ipswich",
+     "a": "Arsenal",
+     "hg": 0,
+     "ag": 4,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-12",
+     "h": "Arsenal",
+     "a": "Brentford",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-05",
+     "h": "Everton",
+     "a": "Arsenal",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-01",
+     "h": "Arsenal",
+     "a": "Fulham",
+     "hg": 2,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-16",
+     "h": "Arsenal",
+     "a": "Chelsea",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 50,
@@ -112,6 +304,10 @@
      "v": 1.61,
      "n": 38
     },
+    "penalti": {
+     "v": 0.11,
+     "n": 38
+    },
     "kg": {
      "v": 55.3,
      "n": 38
@@ -124,7 +320,99 @@
      "v": 39.5,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Fulham",
+     "a": "Manchester City",
+     "hg": 0,
+     "ag": 2,
+     "hc": 1,
+     "ac": 6
+    },
+    {
+     "d": "2025-05-20",
+     "h": "Manchester City",
+     "a": "Bournemouth",
+     "hg": 3,
+     "ag": 1,
+     "hc": 3,
+     "ac": 1
+    },
+    {
+     "d": "2025-05-10",
+     "h": "Southampton",
+     "a": "Manchester City",
+     "hg": 0,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-02",
+     "h": "Manchester City",
+     "a": "Wolves",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-22",
+     "h": "Manchester City",
+     "a": "Aston Villa",
+     "hg": 2,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-19",
+     "h": "Everton",
+     "a": "Manchester City",
+     "hg": 0,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-12",
+     "h": "Manchester City",
+     "a": "Crystal Palace",
+     "hg": 5,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-06",
+     "h": "Manchester United",
+     "a": "Manchester City",
+     "hg": 0,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-02",
+     "h": "Manchester City",
+     "a": "Leicester",
+     "hg": 2,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-15",
+     "h": "Manchester City",
+     "a": "Brighton",
+     "hg": 2,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 49,
@@ -152,6 +440,10 @@
      "v": 2.71,
      "n": 38
     },
+    "penalti": {
+     "v": 0.13,
+     "n": 38
+    },
     "kg": {
      "v": 57.9,
      "n": 38
@@ -164,7 +456,99 @@
      "v": 44.7,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Nottingham Forest",
+     "a": "Chelsea",
+     "hg": 0,
+     "ag": 1,
+     "hc": 7,
+     "ac": 4
+    },
+    {
+     "d": "2025-05-16",
+     "h": "Chelsea",
+     "a": "Manchester United",
+     "hg": 1,
+     "ag": 0,
+     "hc": 7,
+     "ac": 2
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Newcastle",
+     "a": "Chelsea",
+     "hg": 2,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-04",
+     "h": "Chelsea",
+     "a": "Liverpool",
+     "hg": 3,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-26",
+     "h": "Chelsea",
+     "a": "Everton",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-20",
+     "h": "Fulham",
+     "a": "Chelsea",
+     "hg": 1,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-13",
+     "h": "Chelsea",
+     "a": "Ipswich",
+     "hg": 2,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-06",
+     "h": "Brentford",
+     "a": "Chelsea",
+     "hg": 0,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-03",
+     "h": "Chelsea",
+     "a": "Tottenham",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-16",
+     "h": "Arsenal",
+     "a": "Chelsea",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 34,
@@ -192,6 +576,10 @@
      "v": 1.82,
      "n": 38
     },
+    "penalti": {
+     "v": 0.16,
+     "n": 38
+    },
     "kg": {
      "v": 50.0,
      "n": 38
@@ -204,7 +592,99 @@
      "v": 39.5,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Newcastle",
+     "a": "Everton",
+     "hg": 0,
+     "ag": 1,
+     "hc": 12,
+     "ac": 3
+    },
+    {
+     "d": "2025-05-18",
+     "h": "Arsenal",
+     "a": "Newcastle",
+     "hg": 1,
+     "ag": 0,
+     "hc": 10,
+     "ac": 7
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Newcastle",
+     "a": "Chelsea",
+     "hg": 2,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-04",
+     "h": "Brighton",
+     "a": "Newcastle",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-26",
+     "h": "Newcastle",
+     "a": "Ipswich",
+     "hg": 3,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-19",
+     "h": "Aston Villa",
+     "a": "Newcastle",
+     "hg": 4,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-16",
+     "h": "Newcastle",
+     "a": "Crystal Palace",
+     "hg": 5,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-13",
+     "h": "Newcastle",
+     "a": "Manchester United",
+     "hg": 4,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-07",
+     "h": "Leicester",
+     "a": "Newcastle",
+     "hg": 0,
+     "ag": 3,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-02",
+     "h": "Newcastle",
+     "a": "Brentford",
+     "hg": 2,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 529,
@@ -232,6 +712,10 @@
      "v": 1.74,
      "n": 38
     },
+    "penalti": {
+     "v": 0.21,
+     "n": 38
+    },
     "kg": {
      "v": 60.5,
      "n": 38
@@ -244,7 +728,99 @@
      "v": 28.9,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Athletic Club",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 3,
+     "hc": 2,
+     "ac": 6
+    },
+    {
+     "d": "2025-05-18",
+     "h": "Barcelona",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 3,
+     "hc": 11,
+     "ac": 3
+    },
+    {
+     "d": "2025-05-15",
+     "h": "Espanyol",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Barcelona",
+     "a": "Real Madrid",
+     "hg": 4,
+     "ag": 3,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-03",
+     "h": "Valladolid",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-22",
+     "h": "Barcelona",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-19",
+     "h": "Barcelona",
+     "a": "Celta Vigo",
+     "hg": 4,
+     "ag": 3,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-12",
+     "h": "Leganes",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-05",
+     "h": "Barcelona",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-30",
+     "h": "Barcelona",
+     "a": "Girona",
+     "hg": 4,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 541,
@@ -272,6 +848,10 @@
      "v": 1.61,
      "n": 38
     },
+    "penalti": {
+     "v": 0.37,
+     "n": 38
+    },
     "kg": {
      "v": 55.3,
      "n": 38
@@ -284,7 +864,99 @@
      "v": 42.1,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-24",
+     "h": "Real Madrid",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 0,
+     "hc": 11,
+     "ac": 4
+    },
+    {
+     "d": "2025-05-18",
+     "h": "Sevilla",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 2,
+     "hc": 1,
+     "ac": 7
+    },
+    {
+     "d": "2025-05-14",
+     "h": "Real Madrid",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Barcelona",
+     "a": "Real Madrid",
+     "hg": 4,
+     "ag": 3,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-04",
+     "h": "Real Madrid",
+     "a": "Celta Vigo",
+     "hg": 3,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-23",
+     "h": "Getafe",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-20",
+     "h": "Real Madrid",
+     "a": "Athletic Club",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-13",
+     "h": "Alaves",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-05",
+     "h": "Real Madrid",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-29",
+     "h": "Real Madrid",
+     "a": "Leganes",
+     "hg": 3,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 530,
@@ -312,6 +984,10 @@
      "v": 2.05,
      "n": 38
     },
+    "penalti": {
+     "v": 0.18,
+     "n": 38
+    },
     "kg": {
      "v": 44.7,
      "n": 38
@@ -324,7 +1000,99 @@
      "v": 55.3,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Girona",
+     "a": "Atletico Madrid",
+     "hg": 0,
+     "ag": 4,
+     "hc": 1,
+     "ac": 8
+    },
+    {
+     "d": "2025-05-18",
+     "h": "Atletico Madrid",
+     "a": "Real Betis",
+     "hg": 4,
+     "ag": 1,
+     "hc": 7,
+     "ac": 4
+    },
+    {
+     "d": "2025-05-15",
+     "h": "Osasuna",
+     "a": "Atletico Madrid",
+     "hg": 2,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-10",
+     "h": "Atletico Madrid",
+     "a": "Real Sociedad",
+     "hg": 4,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-03",
+     "h": "Alaves",
+     "a": "Atletico Madrid",
+     "hg": 0,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-24",
+     "h": "Atletico Madrid",
+     "a": "Rayo Vallecano",
+     "hg": 3,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-19",
+     "h": "Las Palmas",
+     "a": "Atletico Madrid",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-14",
+     "h": "Atletico Madrid",
+     "a": "Valladolid",
+     "hg": 4,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-06",
+     "h": "Sevilla",
+     "a": "Atletico Madrid",
+     "hg": 1,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-29",
+     "h": "Espanyol",
+     "a": "Atletico Madrid",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 531,
@@ -352,6 +1120,10 @@
      "v": 1.76,
      "n": 38
     },
+    "penalti": {
+     "v": 0.16,
+     "n": 38
+    },
     "kg": {
      "v": 50.0,
      "n": 38
@@ -364,7 +1136,99 @@
      "v": 63.2,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Athletic Club",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 3,
+     "hc": 2,
+     "ac": 6
+    },
+    {
+     "d": "2025-05-18",
+     "h": "Valencia",
+     "a": "Athletic Club",
+     "hg": 0,
+     "ag": 1,
+     "hc": 5,
+     "ac": 3
+    },
+    {
+     "d": "2025-05-15",
+     "h": "Getafe",
+     "a": "Athletic Club",
+     "hg": 0,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Athletic Club",
+     "a": "Alaves",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-04",
+     "h": "Real Sociedad",
+     "a": "Athletic Club",
+     "hg": 0,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-23",
+     "h": "Athletic Club",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-20",
+     "h": "Real Madrid",
+     "a": "Athletic Club",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-13",
+     "h": "Athletic Club",
+     "a": "Rayo Vallecano",
+     "hg": 3,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-06",
+     "h": "Villarreal",
+     "a": "Athletic Club",
+     "hg": 0,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-30",
+     "h": "Athletic Club",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 533,
@@ -392,6 +1256,10 @@
      "v": 2.63,
      "n": 38
     },
+    "penalti": {
+     "v": 0.18,
+     "n": 38
+    },
     "kg": {
      "v": 68.4,
      "n": 38
@@ -404,7 +1272,99 @@
      "v": 34.2,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Villarreal",
+     "a": "Sevilla",
+     "hg": 4,
+     "ag": 2,
+     "hc": 3,
+     "ac": 5
+    },
+    {
+     "d": "2025-05-18",
+     "h": "Barcelona",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 3,
+     "hc": 11,
+     "ac": 3
+    },
+    {
+     "d": "2025-05-14",
+     "h": "Villarreal",
+     "a": "Leganes",
+     "hg": 3,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-10",
+     "h": "Girona",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-03",
+     "h": "Villarreal",
+     "a": "Osasuna",
+     "hg": 4,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-27",
+     "h": "Villarreal",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-23",
+     "h": "Celta Vigo",
+     "a": "Villarreal",
+     "hg": 3,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-20",
+     "h": "Villarreal",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-13",
+     "h": "Real Betis",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-06",
+     "h": "Villarreal",
+     "a": "Athletic Club",
+     "hg": 0,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 492,
@@ -432,6 +1392,10 @@
      "v": 1.24,
      "n": 38
     },
+    "penalti": {
+     "v": 0.13,
+     "n": 38
+    },
     "kg": {
      "v": 42.1,
      "n": 38
@@ -444,7 +1408,99 @@
      "v": 55.3,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-23",
+     "h": "Napoli",
+     "a": "Cagliari",
+     "hg": 2,
+     "ag": 0,
+     "hc": 8,
+     "ac": 3
+    },
+    {
+     "d": "2025-05-18",
+     "h": "Parma",
+     "a": "Napoli",
+     "hg": 0,
+     "ag": 0,
+     "hc": 3,
+     "ac": 2
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Napoli",
+     "a": "Genoa",
+     "hg": 2,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-03",
+     "h": "Lecce",
+     "a": "Napoli",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-27",
+     "h": "Napoli",
+     "a": "Torino",
+     "hg": 2,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-19",
+     "h": "Monza",
+     "a": "Napoli",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-14",
+     "h": "Napoli",
+     "a": "Empoli",
+     "hg": 3,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-07",
+     "h": "Bologna",
+     "a": "Napoli",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-30",
+     "h": "Napoli",
+     "a": "AC Milan",
+     "hg": 2,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-16",
+     "h": "Venezia",
+     "a": "Napoli",
+     "hg": 0,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 505,
@@ -472,6 +1528,10 @@
      "v": 1.5,
      "n": 38
     },
+    "penalti": {
+     "v": 0.24,
+     "n": 38
+    },
     "kg": {
      "v": 47.4,
      "n": 38
@@ -484,7 +1544,99 @@
      "v": 44.7,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-23",
+     "h": "Como",
+     "a": "Inter",
+     "hg": 0,
+     "ag": 2,
+     "hc": 1,
+     "ac": 4
+    },
+    {
+     "d": "2025-05-18",
+     "h": "Inter",
+     "a": "Lazio",
+     "hg": 2,
+     "ag": 2,
+     "hc": 5,
+     "ac": 1
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Torino",
+     "a": "Inter",
+     "hg": 0,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-03",
+     "h": "Inter",
+     "a": "Hellas Verona",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-27",
+     "h": "Inter",
+     "a": "AS Roma",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-20",
+     "h": "Bologna",
+     "a": "Inter",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-12",
+     "h": "Inter",
+     "a": "Cagliari",
+     "hg": 3,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-05",
+     "h": "Parma",
+     "a": "Inter",
+     "hg": 2,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-30",
+     "h": "Inter",
+     "a": "Udinese",
+     "hg": 2,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-16",
+     "h": "Atalanta",
+     "a": "Inter",
+     "hg": 0,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 499,
@@ -512,6 +1664,10 @@
      "v": 1.79,
      "n": 38
     },
+    "penalti": {
+     "v": 0.18,
+     "n": 38
+    },
     "kg": {
      "v": 50.0,
      "n": 38
@@ -524,7 +1680,99 @@
      "v": 44.7,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Atalanta",
+     "a": "Parma",
+     "hg": 2,
+     "ag": 3,
+     "hc": 5,
+     "ac": 6
+    },
+    {
+     "d": "2025-05-17",
+     "h": "Genoa",
+     "a": "Atalanta",
+     "hg": 2,
+     "ag": 3,
+     "hc": 7,
+     "ac": 0
+    },
+    {
+     "d": "2025-05-12",
+     "h": "Atalanta",
+     "a": "AS Roma",
+     "hg": 2,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-04",
+     "h": "Monza",
+     "a": "Atalanta",
+     "hg": 0,
+     "ag": 4,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-27",
+     "h": "Atalanta",
+     "a": "Lecce",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-20",
+     "h": "AC Milan",
+     "a": "Atalanta",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-13",
+     "h": "Atalanta",
+     "a": "Bologna",
+     "hg": 2,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-06",
+     "h": "Atalanta",
+     "a": "Lazio",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-30",
+     "h": "Fiorentina",
+     "a": "Atalanta",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-16",
+     "h": "Atalanta",
+     "a": "Inter",
+     "hg": 0,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 496,
@@ -552,6 +1800,10 @@
      "v": 1.87,
      "n": 38
     },
+    "penalti": {
+     "v": 0.16,
+     "n": 38
+    },
     "kg": {
      "v": 47.4,
      "n": 38
@@ -564,7 +1816,99 @@
      "v": 57.9,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Venezia",
+     "a": "Juventus",
+     "hg": 2,
+     "ag": 3,
+     "hc": 6,
+     "ac": 6
+    },
+    {
+     "d": "2025-05-18",
+     "h": "Juventus",
+     "a": "Udinese",
+     "hg": 2,
+     "ag": 0,
+     "hc": 12,
+     "ac": 3
+    },
+    {
+     "d": "2025-05-10",
+     "h": "Lazio",
+     "a": "Juventus",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-04",
+     "h": "Bologna",
+     "a": "Juventus",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-27",
+     "h": "Juventus",
+     "a": "Monza",
+     "hg": 2,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-23",
+     "h": "Parma",
+     "a": "Juventus",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-12",
+     "h": "Juventus",
+     "a": "Lecce",
+     "hg": 2,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-06",
+     "h": "AS Roma",
+     "a": "Juventus",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-29",
+     "h": "Juventus",
+     "a": "Genoa",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-16",
+     "h": "Fiorentina",
+     "a": "Juventus",
+     "hg": 3,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 497,
@@ -592,6 +1936,10 @@
      "v": 1.76,
      "n": 38
     },
+    "penalti": {
+     "v": 0.21,
+     "n": 38
+    },
     "kg": {
      "v": 47.4,
      "n": 38
@@ -604,7 +1952,99 @@
      "v": 60.5,
      "n": 38
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-25",
+     "h": "Torino",
+     "a": "AS Roma",
+     "hg": 0,
+     "ag": 2,
+     "hc": 2,
+     "ac": 1
+    },
+    {
+     "d": "2025-05-18",
+     "h": "AS Roma",
+     "a": "AC Milan",
+     "hg": 3,
+     "ag": 1,
+     "hc": 4,
+     "ac": 2
+    },
+    {
+     "d": "2025-05-12",
+     "h": "Atalanta",
+     "a": "AS Roma",
+     "hg": 2,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-05-04",
+     "h": "AS Roma",
+     "a": "Fiorentina",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-27",
+     "h": "Inter",
+     "a": "AS Roma",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-19",
+     "h": "AS Roma",
+     "a": "Hellas Verona",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-13",
+     "h": "Lazio",
+     "a": "AS Roma",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-06",
+     "h": "AS Roma",
+     "a": "Juventus",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-29",
+     "h": "Lecce",
+     "a": "AS Roma",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-16",
+     "h": "AS Roma",
+     "a": "Cagliari",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 157,
@@ -632,6 +2072,10 @@
      "v": 1.44,
      "n": 34
     },
+    "penalti": {
+     "v": 0.29,
+     "n": 34
+    },
     "kg": {
      "v": 52.9,
      "n": 34
@@ -644,7 +2088,99 @@
      "v": 23.5,
      "n": 34
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-17",
+     "h": "1899 Hoffenheim",
+     "a": "Bayern München",
+     "hg": 0,
+     "ag": 4,
+     "hc": 1,
+     "ac": 4
+    },
+    {
+     "d": "2025-05-10",
+     "h": "Bayern München",
+     "a": "Borussia Mönchengladbach",
+     "hg": 2,
+     "ag": 0,
+     "hc": 4,
+     "ac": 9
+    },
+    {
+     "d": "2025-05-03",
+     "h": "RB Leipzig",
+     "a": "Bayern München",
+     "hg": 3,
+     "ag": 3,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-26",
+     "h": "Bayern München",
+     "a": "FSV Mainz 05",
+     "hg": 3,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-19",
+     "h": "1. FC Heidenheim",
+     "a": "Bayern München",
+     "hg": 0,
+     "ag": 4,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-12",
+     "h": "Bayern München",
+     "a": "Borussia Dortmund",
+     "hg": 2,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-04",
+     "h": "FC Augsburg",
+     "a": "Bayern München",
+     "hg": 1,
+     "ag": 3,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-29",
+     "h": "Bayern München",
+     "a": "FC St. Pauli",
+     "hg": 3,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-15",
+     "h": "Union Berlin",
+     "a": "Bayern München",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-08",
+     "h": "Bayern München",
+     "a": "VfL Bochum",
+     "hg": 2,
+     "ag": 3,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 168,
@@ -672,6 +2208,10 @@
      "v": 1.85,
      "n": 34
     },
+    "penalti": {
+     "v": 0.18,
+     "n": 34
+    },
     "kg": {
      "v": 70.6,
      "n": 34
@@ -684,7 +2224,99 @@
      "v": 38.2,
      "n": 34
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-17",
+     "h": "FSV Mainz 05",
+     "a": "Bayer Leverkusen",
+     "hg": 2,
+     "ag": 2,
+     "hc": 8,
+     "ac": 3
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Bayer Leverkusen",
+     "a": "Borussia Dortmund",
+     "hg": 2,
+     "ag": 4,
+     "hc": 12,
+     "ac": 0
+    },
+    {
+     "d": "2025-05-04",
+     "h": "SC Freiburg",
+     "a": "Bayer Leverkusen",
+     "hg": 2,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-26",
+     "h": "Bayer Leverkusen",
+     "a": "FC Augsburg",
+     "hg": 2,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-20",
+     "h": "FC St. Pauli",
+     "a": "Bayer Leverkusen",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-12",
+     "h": "Bayer Leverkusen",
+     "a": "Union Berlin",
+     "hg": 0,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-05",
+     "h": "1. FC Heidenheim",
+     "a": "Bayer Leverkusen",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-28",
+     "h": "Bayer Leverkusen",
+     "a": "VfL Bochum",
+     "hg": 3,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-16",
+     "h": "VfB Stuttgart",
+     "a": "Bayer Leverkusen",
+     "hg": 3,
+     "ag": 4,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-08",
+     "h": "Bayer Leverkusen",
+     "a": "Werder Bremen",
+     "hg": 0,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 169,
@@ -712,6 +2344,10 @@
      "v": 1.65,
      "n": 34
     },
+    "penalti": {
+     "v": 0.15,
+     "n": 34
+    },
     "kg": {
      "v": 64.7,
      "n": 34
@@ -724,7 +2360,99 @@
      "v": 35.3,
      "n": 34
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-17",
+     "h": "SC Freiburg",
+     "a": "Eintracht Frankfurt",
+     "hg": 1,
+     "ag": 3,
+     "hc": 4,
+     "ac": 7
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Eintracht Frankfurt",
+     "a": "FC St. Pauli",
+     "hg": 2,
+     "ag": 2,
+     "hc": 3,
+     "ac": 1
+    },
+    {
+     "d": "2025-05-04",
+     "h": "FSV Mainz 05",
+     "a": "Eintracht Frankfurt",
+     "hg": 1,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-26",
+     "h": "Eintracht Frankfurt",
+     "a": "RB Leipzig",
+     "hg": 4,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-20",
+     "h": "FC Augsburg",
+     "a": "Eintracht Frankfurt",
+     "hg": 0,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-13",
+     "h": "Eintracht Frankfurt",
+     "a": "1. FC Heidenheim",
+     "hg": 3,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-05",
+     "h": "Werder Bremen",
+     "a": "Eintracht Frankfurt",
+     "hg": 2,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-29",
+     "h": "Eintracht Frankfurt",
+     "a": "VfB Stuttgart",
+     "hg": 1,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-16",
+     "h": "VfL Bochum",
+     "a": "Eintracht Frankfurt",
+     "hg": 1,
+     "ag": 3,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-09",
+     "h": "Eintracht Frankfurt",
+     "a": "Union Berlin",
+     "hg": 1,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 165,
@@ -752,6 +2480,10 @@
      "v": 2.26,
      "n": 34
     },
+    "penalti": {
+     "v": 0.18,
+     "n": 34
+    },
     "kg": {
      "v": 67.6,
      "n": 34
@@ -764,7 +2496,99 @@
      "v": 29.4,
      "n": 34
     }
-   }
+   },
+   "son10": [
+    {
+     "d": "2025-05-17",
+     "h": "Borussia Dortmund",
+     "a": "Holstein Kiel",
+     "hg": 3,
+     "ag": 0,
+     "hc": 7,
+     "ac": 1
+    },
+    {
+     "d": "2025-05-11",
+     "h": "Bayer Leverkusen",
+     "a": "Borussia Dortmund",
+     "hg": 2,
+     "ag": 4,
+     "hc": 12,
+     "ac": 0
+    },
+    {
+     "d": "2025-05-03",
+     "h": "Borussia Dortmund",
+     "a": "VfL Wolfsburg",
+     "hg": 4,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-26",
+     "h": "1899 Hoffenheim",
+     "a": "Borussia Dortmund",
+     "hg": 2,
+     "ag": 3,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-20",
+     "h": "Borussia Dortmund",
+     "a": "Borussia Mönchengladbach",
+     "hg": 3,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-12",
+     "h": "Bayern München",
+     "a": "Borussia Dortmund",
+     "hg": 2,
+     "ag": 2,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-04-05",
+     "h": "SC Freiburg",
+     "a": "Borussia Dortmund",
+     "hg": 1,
+     "ag": 4,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-30",
+     "h": "Borussia Dortmund",
+     "a": "FSV Mainz 05",
+     "hg": 3,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-15",
+     "h": "RB Leipzig",
+     "a": "Borussia Dortmund",
+     "hg": 2,
+     "ag": 0,
+     "hc": null,
+     "ac": null
+    },
+    {
+     "d": "2025-03-08",
+     "h": "Borussia Dortmund",
+     "a": "FC Augsburg",
+     "hg": 0,
+     "ag": 1,
+     "hc": null,
+     "ac": null
+    }
+   ]
   },
   {
    "id": 160,
@@ -792,6 +2616,10 @@
      "v": 1.65,
      "n": 34
     },
+    "penalti": {
+     "v": 0.12,
+     "n": 34
+    },
     "kg": {
      "v": 55.9,
      "n": 34
@@ -804,7 +2632,8 @@
      "v": 32.4,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 85,
@@ -832,6 +2661,10 @@
      "v": 1.09,
      "n": 34
     },
+    "penalti": {
+     "v": 0.21,
+     "n": 34
+    },
     "kg": {
      "v": 79.4,
      "n": 34
@@ -844,7 +2677,8 @@
      "v": 26.5,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 81,
@@ -872,6 +2706,10 @@
      "v": 2.06,
      "n": 34
     },
+    "penalti": {
+     "v": 0.29,
+     "n": 34
+    },
     "kg": {
      "v": 67.6,
      "n": 34
@@ -884,7 +2722,8 @@
      "v": 32.4,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 91,
@@ -912,6 +2751,10 @@
      "v": 1.88,
      "n": 34
     },
+    "penalti": {
+     "v": 0.21,
+     "n": 34
+    },
     "kg": {
      "v": 61.8,
      "n": 34
@@ -924,7 +2767,8 @@
      "v": 35.3,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 84,
@@ -952,6 +2796,10 @@
      "v": 1.88,
      "n": 34
     },
+    "penalti": {
+     "v": 0.18,
+     "n": 34
+    },
     "kg": {
      "v": 67.6,
      "n": 34
@@ -964,7 +2812,8 @@
      "v": 41.2,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 79,
@@ -992,6 +2841,10 @@
      "v": 2.32,
      "n": 34
     },
+    "penalti": {
+     "v": 0.29,
+     "n": 34
+    },
     "kg": {
      "v": 58.8,
      "n": 34
@@ -1004,7 +2857,8 @@
      "v": 50.0,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 645,
@@ -1032,6 +2886,10 @@
      "v": 2.42,
      "n": 36
     },
+    "penalti": {
+     "v": 0.36,
+     "n": 36
+    },
     "kg": {
      "v": 58.3,
      "n": 36
@@ -1044,7 +2902,8 @@
      "v": 33.3,
      "n": 36
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 611,
@@ -1072,6 +2931,10 @@
      "v": 2.25,
      "n": 36
     },
+    "penalti": {
+     "v": 0.31,
+     "n": 36
+    },
     "kg": {
      "v": 61.1,
      "n": 36
@@ -1084,7 +2947,8 @@
      "v": 27.8,
      "n": 36
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 3603,
@@ -1112,6 +2976,10 @@
      "v": 2.5,
      "n": 36
     },
+    "penalti": {
+     "v": 0.19,
+     "n": 36
+    },
     "kg": {
      "v": 41.7,
      "n": 36
@@ -1124,7 +2992,8 @@
      "v": 47.2,
      "n": 36
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 549,
@@ -1152,6 +3021,10 @@
      "v": 1.94,
      "n": 36
     },
+    "penalti": {
+     "v": 0.36,
+     "n": 36
+    },
     "kg": {
      "v": 63.9,
      "n": 36
@@ -1164,7 +3037,8 @@
      "v": 55.6,
      "n": 36
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 564,
@@ -1192,6 +3066,10 @@
      "v": 2.5,
      "n": 36
     },
+    "penalti": {
+     "v": 0.36,
+     "n": 36
+    },
     "kg": {
      "v": 55.6,
      "n": 36
@@ -1204,7 +3082,8 @@
      "v": 41.7,
      "n": 36
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 197,
@@ -1232,6 +3111,10 @@
      "v": 1.03,
      "n": 34
     },
+    "penalti": {
+     "v": 0.12,
+     "n": 34
+    },
     "kg": {
      "v": 67.6,
      "n": 34
@@ -1244,7 +3127,8 @@
      "v": 14.7,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 194,
@@ -1272,6 +3156,10 @@
      "v": 1.62,
      "n": 34
     },
+    "penalti": {
+     "v": 0.26,
+     "n": 34
+    },
     "kg": {
      "v": 47.1,
      "n": 34
@@ -1284,7 +3172,8 @@
      "v": 44.1,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 209,
@@ -1312,6 +3201,10 @@
      "v": 1.41,
      "n": 34
     },
+    "penalti": {
+     "v": 0.18,
+     "n": 34
+    },
     "kg": {
      "v": 61.8,
      "n": 34
@@ -1324,7 +3217,8 @@
      "v": 41.2,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 207,
@@ -1352,6 +3246,10 @@
      "v": 1.44,
      "n": 34
     },
+    "penalti": {
+     "v": 0.06,
+     "n": 34
+    },
     "kg": {
      "v": 61.8,
      "n": 34
@@ -1364,7 +3262,8 @@
      "v": 41.2,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 201,
@@ -1392,6 +3291,10 @@
      "v": 1.78,
      "n": 36
     },
+    "penalti": {
+     "v": 0.06,
+     "n": 36
+    },
     "kg": {
      "v": 58.3,
      "n": 36
@@ -1404,7 +3307,8 @@
      "v": 38.9,
      "n": 36
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 228,
@@ -1432,6 +3336,10 @@
      "v": 2.18,
      "n": 34
     },
+    "penalti": {
+     "v": 0.38,
+     "n": 34
+    },
     "kg": {
      "v": 52.9,
      "n": 34
@@ -1444,7 +3352,8 @@
      "v": 32.4,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 211,
@@ -1472,6 +3381,10 @@
      "v": 1.94,
      "n": 34
     },
+    "penalti": {
+     "v": 0.35,
+     "n": 34
+    },
     "kg": {
      "v": 50.0,
      "n": 34
@@ -1484,7 +3397,8 @@
      "v": 32.4,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 212,
@@ -1512,6 +3426,10 @@
      "v": 2.82,
      "n": 34
     },
+    "penalti": {
+     "v": 0.32,
+     "n": 34
+    },
     "kg": {
      "v": 41.2,
      "n": 34
@@ -1524,7 +3442,8 @@
      "v": 47.1,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 217,
@@ -1552,6 +3471,10 @@
      "v": 2.12,
      "n": 34
     },
+    "penalti": {
+     "v": 0.18,
+     "n": 34
+    },
     "kg": {
      "v": 52.9,
      "n": 34
@@ -1564,7 +3487,8 @@
      "v": 52.9,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 227,
@@ -1592,6 +3516,10 @@
      "v": 3.59,
      "n": 34
     },
+    "penalti": {
+     "v": 0.12,
+     "n": 34
+    },
     "kg": {
      "v": 41.2,
      "n": 34
@@ -1604,7 +3532,8 @@
      "v": 70.6,
      "n": 34
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 1393,
@@ -1632,6 +3561,10 @@
      "v": 2.5,
      "n": 40
     },
+    "penalti": {
+     "v": 0.3,
+     "n": 40
+    },
     "kg": {
      "v": 45.0,
      "n": 40
@@ -1644,7 +3577,8 @@
      "v": 47.5,
      "n": 40
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 569,
@@ -1672,6 +3606,10 @@
      "v": 1.5,
      "n": 40
     },
+    "penalti": {
+     "v": 0.2,
+     "n": 40
+    },
     "kg": {
      "v": 62.5,
      "n": 40
@@ -1684,7 +3622,8 @@
      "v": 40.0,
      "n": 40
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 742,
@@ -1712,6 +3651,10 @@
      "v": 1.57,
      "n": 40
     },
+    "penalti": {
+     "v": 0.3,
+     "n": 40
+    },
     "kg": {
      "v": 52.5,
      "n": 40
@@ -1724,7 +3667,8 @@
      "v": 42.5,
      "n": 40
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 554,
@@ -1752,6 +3696,10 @@
      "v": 1.77,
      "n": 40
     },
+    "penalti": {
+     "v": 0.15,
+     "n": 40
+    },
     "kg": {
      "v": 35.0,
      "n": 40
@@ -1764,7 +3712,8 @@
      "v": 52.5,
      "n": 40
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 740,
@@ -1792,6 +3741,10 @@
      "v": 2.24,
      "n": 41
     },
+    "penalti": {
+     "v": 0.15,
+     "n": 41
+    },
     "kg": {
      "v": 58.5,
      "n": 41
@@ -1804,7 +3757,8 @@
      "v": 48.8,
      "n": 41
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 63,
@@ -1832,6 +3786,10 @@
      "v": 1.52,
      "n": 46
     },
+    "penalti": {
+     "v": 0.09,
+     "n": 46
+    },
     "kg": {
      "v": 37.0,
      "n": 46
@@ -1844,7 +3802,8 @@
      "v": 54.3,
      "n": 46
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 44,
@@ -1872,6 +3831,10 @@
      "v": 1.89,
      "n": 46
     },
+    "penalti": {
+     "v": 0.09,
+     "n": 46
+    },
     "kg": {
      "v": 30.4,
      "n": 46
@@ -1884,7 +3847,8 @@
      "v": 67.4,
      "n": 46
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 62,
@@ -1912,6 +3876,10 @@
      "v": 2.06,
      "n": 49
     },
+    "penalti": {
+     "v": 0.12,
+     "n": 49
+    },
     "kg": {
      "v": 38.8,
      "n": 49
@@ -1924,7 +3892,8 @@
      "v": 61.2,
      "n": 49
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 746,
@@ -1952,6 +3921,10 @@
      "v": 2.35,
      "n": 49
     },
+    "penalti": {
+     "v": 0.1,
+     "n": 49
+    },
     "kg": {
      "v": 47.9,
      "n": 48
@@ -1964,7 +3937,8 @@
      "v": 54.2,
      "n": 48
     }
-   }
+   },
+   "son10": []
   },
   {
    "id": 1346,
@@ -1992,6 +3966,10 @@
      "v": 1.73,
      "n": 48
     },
+    "penalti": {
+     "v": 0.08,
+     "n": 48
+    },
     "kg": {
      "v": 53.2,
      "n": 47
@@ -2004,7 +3982,8 @@
      "v": 46.8,
      "n": 47
     }
-   }
+   },
+   "son10": []
   }
  ]
 }
