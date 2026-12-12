@@ -18,7 +18,6 @@ button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-o
 .hd h1{color:var(--pitch);margin:0;font:800 34px/1 'Barlow Condensed',sans-serif}
 .hd h1 span{color:var(--ink)}
 .upd{font-size:13px;color:var(--soft);text-align:end}
-.note{background:var(--chip);font-size:13px;border-radius:10px;padding:8px 12px;margin:0 0 12px}
 .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:none;height:44px;padding:0 16px;border-radius:999px;border:none;background:var(--chip);color:var(--ink);font:700 18px/1 'Barlow Condensed',sans-serif;cursor:pointer}
@@ -69,7 +68,14 @@ button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-o
 .sw::after{content:'';position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .15s}
 .sw[aria-checked=true]{background:var(--pitch)}.sw[aria-checked=true]::after{left:28px}
 .soon{font-size:12px;font-weight:700;color:var(--soft);background:var(--chip);border-radius:999px;padding:4px 10px;white-space:nowrap}
-.close{height:48px;border-radius:14px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:700 18px/1 'Barlow Condensed',sans-serif;cursor:pointer}
+.grab{display:block;width:44px;height:5px;border-radius:5px;background:var(--line);margin:-8px auto 4px;cursor:grab;position:relative}
+.grab::before{content:'';position:absolute;inset:-14px -40px}
+.sheet>div{touch-action:none;transform:translateY(100%);transition:transform .25s ease}
+.sheet.up>div{transform:none}
+.sheet>div.drag{transition:none}
+.sheet{transition:background .25s}
+.sheet:not(.up){background:rgb(0 0 0 / 0)}
+@media (prefers-reduced-motion:reduce){.sheet>div,.sheet{transition:none}}
 </style>
 </head>
 <body>
@@ -78,7 +84,6 @@ button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-o
 <h1>mac<span>onu</span></h1>
 <div class="upd">Son güncelleme<br><b class="num" style="font-size:17px" id="upd">…</b></div>
 </header>
-<p class="note" id="note">Veriler yükleniyor…</p>
 <nav class="tabs" id="tabs" role="tablist" aria-label="İstatistik sayfaları"></nav>
 <div class="ctl">
 <select id="lig" aria-label="Lig"></select>
@@ -94,23 +99,23 @@ button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-o
 <li><button type="button" data-s="hesap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Hesap</button></li>
 </ul></nav>
 <div class="sheet" id="sh-ayar" role="dialog" aria-modal="true" aria-label="Ayarlar"><div>
+<span class="grab" data-close aria-hidden="true"></span>
 <h2>Ayarlar</h2>
 <div class="opt"><span>Koyu tema<small>Gece gözü yormaz</small></span><button class="sw" id="dark" type="button" role="switch" aria-checked="false" aria-label="Koyu tema"></button></div>
 <div class="opt"><span>Bildirimler<small>Veriler güncellenince haber ver</small></span><span class="soon">Yakında</span></div>
 <div class="opt"><span>Favori takımlar<small>Takımlarını en üstte gör</small></span><span class="soon">Yakında</span></div>
-<button class="close" type="button" data-close>Kapat</button>
 </div></div>
 <div class="sheet" id="sh-pro" role="dialog" aria-modal="true" aria-label="Premium"><div>
+<span class="grab" data-close aria-hidden="true"></span>
 <h2>Premium</h2>
 <div class="opt"><span>Reklamsız kullanım</span><span class="soon">Yakında</span></div>
 <div class="opt"><span>Form sıralaması (son 5 maç)</span><span class="soon">Yakında</span></div>
 <div class="opt"><span>Daha fazla lig ve takım</span><span class="soon">Yakında</span></div>
-<button class="close" type="button" data-close>Kapat</button>
 </div></div>
 <div class="sheet" id="sh-hesap" role="dialog" aria-modal="true" aria-label="Hesap"><div>
+<span class="grab" data-close aria-hidden="true"></span>
 <h2>Hesap</h2>
 <div class="opt"><span>Giriş yap / Kayıt ol<small>Ayarların ve favorilerin her cihazda</small></span><span class="soon">Yakında</span></div>
-<button class="close" type="button" data-close>Kapat</button>
 </div></div>
 <script>
 {
@@ -161,11 +166,29 @@ $('lig').addEventListener('change',e=>{lig=e.target.value;if(D)render()});
 document.querySelectorAll('[data-o]').forEach(b=>b.addEventListener('click',()=>{ord=b.dataset.o;document.querySelectorAll('[data-o]').forEach(x=>x.setAttribute('aria-pressed',x===b));if(D)render()}));
 
 const nav=document.querySelector('.bnav');
-const openS=k=>{document.querySelectorAll('.sheet').forEach(x=>x.classList.toggle('on',x.id==='sh-'+k));nav.querySelectorAll('button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.s===k||(k==='home'&&b.dataset.s==='home')));if(k!=='home'){const c=document.querySelector('#sh-'+k+' [data-close]');c&&c.focus()}};
+let openK='home';
+const openS=k=>{
+ nav.querySelectorAll('button').forEach(b=>b.dataset.s===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+ document.querySelectorAll('.sheet.on').forEach(x=>{if(x.id!=='sh-'+k){x.classList.remove('up');x.firstElementChild.style.transform='';setTimeout(()=>{if(!x.classList.contains('up'))x.classList.remove('on')},260)}});
+ openK=k;
+ if(k!=='home'){const x=$('sh-'+k);x.classList.add('on');x.offsetWidth;x.classList.add('up');x.firstElementChild.focus({preventScroll:true})}
+};
 nav.addEventListener('click',e=>{const b=e.target.closest('button');if(b)openS(b.dataset.s)});
-document.querySelectorAll('.sheet').forEach(x=>x.addEventListener('click',e=>{if(e.target===x||e.target.closest('[data-close]'))openS('home')}));
+document.querySelectorAll('.sheet').forEach(x=>{
+ const p=x.firstElementChild;p.tabIndex=-1;
+ x.addEventListener('click',e=>{if(e.target===x||e.target.closest('[data-close]'))openS('home')});
+ let y0=null,dy=0,t0=0,drag=false;
+ p.addEventListener('pointerdown',e=>{y0=e.clientY;dy=0;t0=e.timeStamp;drag=false});
+ p.addEventListener('pointermove',e=>{if(y0==null)return;dy=Math.max(0,e.clientY-y0);
+  if(!drag&&dy>8){drag=true;p.classList.add('drag');try{p.setPointerCapture(e.pointerId)}catch(_){}}
+  if(drag)p.style.transform=`translateY(${dy}px)`});
+ const end=e=>{if(y0==null)return;const v=dy/Math.max(1,e.timeStamp-t0);y0=null;p.classList.remove('drag');
+  if(drag&&(dy>p.offsetHeight*0.3||(v>0.5&&dy>50))){p.style.transform='';openS('home')}else p.style.transform='';
+  if(drag){const stop=ev=>{ev.stopPropagation();ev.preventDefault()};p.addEventListener('click',stop,{capture:true,once:true});setTimeout(()=>p.removeEventListener('click',stop,{capture:true}),50)}
+  drag=false};
+ p.addEventListener('pointerup',end);p.addEventListener('pointercancel',end);
+});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')openS('home')});
-nav.querySelectorAll('button').forEach(b=>{if(b.dataset.s==='home')b.setAttribute('aria-current','page')});
 const setDark=on=>{document.documentElement.dataset.theme=on?'dark':'light';$('dark').setAttribute('aria-checked',on);try{localStorage.setItem('maconu-tema',on?'dark':'light')}catch(e){}};
 $('dark').addEventListener('click',()=>setDark($('dark').getAttribute('aria-checked')!=='true'));
 try{if(localStorage.getItem('maconu-tema')==='dark')setDark(true)}catch(e){}
@@ -173,9 +196,8 @@ try{if(localStorage.getItem('maconu-tema')==='dark')setDark(true)}catch(e){}
 fetch('data/stats.json?'+Date.now()).then(r=>r.json()).then(d=>{
  D=d;
  $('upd').textContent=new Date(d.updated).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'});
- $('note').textContent=`${d.season}-${String(d.season+1).slice(2)} sezonu verisi (test). 10 ligin ilk 5 takımı, sezon başından itibaren birikimli ortalama.`;
  render();
-}).catch(()=>{$('note').textContent='Veri yüklenemedi. Biraz sonra tekrar dene.'});
+}).catch(()=>{$('pages').innerHTML='<p class="empty" style="flex:1">Veri yüklenemedi. Biraz sonra tekrar dene.</p>'});
 }
 </script>
 </body>
