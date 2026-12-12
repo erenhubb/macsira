@@ -37,14 +37,14 @@ button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-o
 .row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:10px 2px;border-top:1px solid var(--line)}
 .rk{font:800 24px/1 'Barlow Condensed',sans-serif;color:var(--soft);text-align:center}
 .row.top .rk{color:var(--pitch)}
-.row:first-child .rk{color:#C9A227}
+.row.r1 .rk{color:#C9A227}
 .tm{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta{font-size:12.5px;color:var(--soft)}
 .val{font:800 28px/1 'Barlow Condensed',sans-serif;text-align:end;white-space:nowrap}
 .val small{display:block;font:600 12px/1.3 Inter,sans-serif;color:var(--soft)}
 .bar{grid-column:2/4;height:6px;border-radius:6px;background:var(--chip);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--pitch);border-radius:6px}
-.row:first-child .bar i{background:var(--acc)}
+.row.r1 .bar i{background:var(--acc)}
 .empty{color:var(--soft);padding:24px 4px;text-align:center}
 .nav{display:flex;gap:10px;margin-top:12px}
 .nav button{flex:1;height:48px;border-radius:14px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:700 18px/1 'Barlow Condensed',sans-serif;cursor:pointer}
@@ -108,6 +108,18 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
 .ad>div{width:100%;max-width:400px;aspect-ratio:3/4;background:var(--panel);color:var(--soft);border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:relative;font-weight:700}
 .ad button{position:absolute;top:12px;right:12px;height:36px;min-width:36px;padding:0 12px;border-radius:999px;border:none;background:var(--chip);color:var(--ink);font-weight:700;cursor:pointer}
 .ad button:disabled{opacity:.6;cursor:default}
+
+.row.pin{background:color-mix(in srgb,var(--acc) 14%,transparent);border-radius:12px;border-top-color:transparent;padding-left:6px;padding-right:6px}
+.row.pin+.row.pin{margin-top:4px}
+.pinsep{height:2px;background:var(--line);margin:8px 0 2px;border-radius:2px}
+.st{color:#D9A400;margin-right:5px}
+.fav{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--panel);color:var(--soft);font-size:22px;line-height:1;cursor:pointer;flex:none;margin-left:auto}
+.fav[aria-pressed=true]{color:#D9A400;border-color:#E9C75A;background:color-mix(in srgb,var(--acc) 18%,var(--panel))}
+.toast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:600;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1}
+.favl{display:flex;flex-direction:column;gap:6px;width:100%}
+.favi{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:600}
+.favi button{height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-weight:600;cursor:pointer}
 </style>
 </head>
 <body>
@@ -135,7 +147,7 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
 <h2>Ayarlar</h2>
 <div class="opt"><span>Koyu tema<small>Gece gözü yormaz</small></span><button class="sw" id="dark" type="button" role="switch" aria-checked="false" aria-label="Koyu tema"></button></div>
 <div class="opt"><span>Bildirimler<small>Veriler güncellenince haber ver</small></span><span class="soon">Yakında</span></div>
-<div class="opt"><span>Favori takımlar<small>Takımlarını en üstte gör</small></span><span class="soon">Yakında</span></div>
+<div class="opt" style="flex-wrap:wrap"><span>Favori takımlar<small id="favh">Takım sayfasındaki ☆ ile ekle (en fazla 3)</small></span><div class="favl" id="favl"></div></div>
 </div></div>
 <div class="sheet" id="sh-pro" role="dialog" aria-modal="true" aria-label="Premium"><div>
 <span class="grab" data-close aria-hidden="true"></span>
@@ -150,7 +162,7 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
 <div class="opt"><span>Giriş yap / Kayıt ol<small>Ayarların ve favorilerin her cihazda</small></span><span class="soon">Yakında</span></div>
 </div></div>
 <div class="tp" id="tp" role="dialog" aria-modal="true" aria-labelledby="tpn"><div class="in">
-<div class="tph"><button class="back" id="tpback" type="button" aria-label="Geri">‹</button><div style="min-width:0"><h2 id="tpn"></h2><small id="tpl"></small></div></div>
+<div class="tph"><button class="back" id="tpback" type="button" aria-label="Geri">‹</button><div style="min-width:0"><h2 id="tpn"></h2><small id="tpl"></small></div><button class="fav" id="tpfav" type="button" aria-pressed="false" aria-label="Favorilere ekle">☆</button></div>
 <div class="sum" id="tps"></div>
 <div class="ml" id="tpm"></div>
 </div></div>
@@ -188,7 +200,7 @@ function render(){
   return `<section class="page" role="tabpanel" aria-label="${S.ad}">
 <div class="ph"><h2>${S.ad}</h2><small>Sezon ortalaması · ${ord==='desc'?'en çok':'en az'}</small></div>
 <p class="lgavg">${info}</p>
-${rows.length?rows.map((T,i)=>{const s=T.stats[S.id];return `<div class="row${i<3?' top':''}" data-id="${T.id}" role="button" tabindex="0"><span class="rk">${i+1}</span><div><div class="tm">${esc(T.name)}</div><div class="meta">${esc(LIGS[T.lc]||T.lc)} · ${s.n} maç</div></div><div class="val num">${fmt(s.v,S.d)}${S.pct?'%':''}<small>${S.bir}</small></div><div class="bar"><i style="width:${Math.round(s.v/mx*100)}%"></i></div></div>`}).join(''):'<p class="empty">Bu istatistik için henüz veri yok. Her gün yeni maçlar ekleniyor.</p>'}
+${rows.length?(()=>{const R=(T,i,pin)=>{const s=T.stats[S.id];return `<div class="row${i<3?' top':''}${i===0?' r1':''}${pin?' pin':''}" data-id="${T.id}" role="button" tabindex="0"><span class="rk">${i+1}</span><div><div class="tm">${FAV.includes(T.id)?'<span class="st" aria-label="Favori">★</span>':''}${esc(T.name)}</div><div class="meta">${esc(LIGS[T.lc]||T.lc)} · ${s.n} maç</div></div><div class="val num">${fmt(s.v,S.d)}${S.pct?'%':''}<small>${S.bir}</small></div><div class="bar"><i style="width:${Math.round(s.v/mx*100)}%"></i></div></div>`};const pins=rows.map((T,i)=>[T,i]).filter(([T])=>FAV.includes(T.id));return (pins.length?pins.map(([T,i])=>R(T,i,1)).join('')+'<div class="pinsep"></div>':'')+rows.map((T,i)=>R(T,i,0)).join('')})():'<p class="empty">Bu istatistik için henüz veri yok. Her gün yeni maçlar ekleniyor.</p>'}
 </section>`}).join('');
  const p=$('pages');p.style.scrollBehavior='auto';p.scrollLeft=cur*step();p.style.scrollBehavior='';
 }
@@ -236,11 +248,30 @@ const setDark=on=>{document.documentElement.dataset.theme=on?'dark':'light';$('d
 $('dark').addEventListener('click',()=>setDark($('dark').getAttribute('aria-checked')!=='true'));
 try{if(localStorage.getItem('maconu-tema')==='dark')setDark(true)}catch(e){}
 
+// --- Favoriler ---
+let FAV=[];try{FAV=JSON.parse(localStorage.getItem('maconu-fav')||'[]').filter(Number.isInteger).slice(0,3)}catch(e){}
+let tpId=null,toastT=0;
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),1800)};
+const saveFav=()=>{try{localStorage.setItem('maconu-fav',JSON.stringify(FAV))}catch(e){}};
+function favUI(){
+ const b=$('tpfav'),on=FAV.includes(tpId);b.setAttribute('aria-pressed',on);b.textContent=on?'★':'☆';b.setAttribute('aria-label',on?'Favorilerden çıkar':'Favorilere ekle');
+ const L=$('favl');if(!D){L.innerHTML='';return}
+ L.innerHTML=FAV.map(id=>{const T=D.teams.find(x=>x.id===id);return T?`<div class="favi"><span><span class="st">★</span>${esc(T.name)}</span><button type="button" data-unfav="${id}">Kaldır</button></div>`:''}).join('');
+}
+function toggleFav(id){
+ if(FAV.includes(id)){FAV=FAV.filter(x=>x!==id);toast('Favorilerden çıkarıldı')}
+ else{if(FAV.length>=3){toast('En fazla 3 favori takım seçebilirsin');return}FAV.push(id);toast('★ Favorilere eklendi')}
+ saveFav();favUI();if(D)render();
+}
+$('tpfav').addEventListener('click',()=>{if(tpId!=null)toggleFav(tpId)});
+$('favl').addEventListener('click',e=>{const b=e.target.closest('[data-unfav]');if(b)toggleFav(+b.dataset.unfav)});
+
 // --- Takim sayfasi ---
 let taps=0,tpOpen=false;
 const tdate=d=>new Date(d+'T12:00:00').toLocaleDateString('tr-TR',{day:'numeric',month:'short'});
 function showTeam(id){
  const T=D.teams.find(x=>x.id===id);if(!T)return;
+ tpId=id;favUI();
  $('tpn').textContent=T.name;$('tpl').textContent=LIGS[T.lc]||T.lc;
  const L=(T.son10||[]).filter(m=>m.hg!=null&&m.ag!=null);
  const n=L.length;
@@ -278,15 +309,16 @@ addEventListener('popstate',()=>closeTeam(true));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tpOpen&&!$('ad').classList.contains('on'))closeTeam(false)});
 
 // --- Otomatik guncelleme: ana ekrana eklenmis uygulama eski surumde kalmasin ---
-const VER='9';
+const VER='10';
 fetch('index.html?'+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{const m=t.match(/const VER='(\w+)'/);if(m&&m[1]!==VER&&!sessionStorage.getItem('mv'+m[1])){try{sessionStorage.setItem('mv'+m[1],1)}catch(e){}location.replace(location.pathname+'?v='+m[1])}}).catch(()=>{});
 
 fetch('data/stats.json?'+Date.now()).then(r=>r.json()).then(d=>{
  D=d;
  $('upd').textContent=new Date(d.updated).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'});
- render();
+ render();favUI();
 }).catch(()=>{$('pages').innerHTML='<p class="empty" style="flex:1">Veri yüklenemedi. Biraz sonra tekrar dene.</p>'});
 }
 </script>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
