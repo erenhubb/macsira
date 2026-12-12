@@ -73,7 +73,8 @@ button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-o
 .sheet>div{touch-action:none;transform:translateY(100%);transition:transform .25s ease}
 .sheet.up>div{transform:none}
 .sheet>div.drag{transition:none}
-.sheet{transition:background .25s}
+.sheet{transition:background .25s;touch-action:none;overscroll-behavior:contain}
+html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
 .sheet:not(.up){background:rgb(0 0 0 / 0)}
 @media (prefers-reduced-motion:reduce){.sheet>div,.sheet{transition:none}}
 </style>
@@ -171,11 +172,13 @@ const openS=k=>{
  nav.querySelectorAll('button').forEach(b=>b.dataset.s===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
  document.querySelectorAll('.sheet.on').forEach(x=>{if(x.id!=='sh-'+k){x.classList.remove('up');x.firstElementChild.style.transform='';setTimeout(()=>{if(!x.classList.contains('up'))x.classList.remove('on')},260)}});
  openK=k;
+ document.documentElement.classList.toggle('lock',k!=='home');
  if(k!=='home'){const x=$('sh-'+k);x.classList.add('on');x.offsetWidth;x.classList.add('up');x.firstElementChild.focus({preventScroll:true})}
 };
 nav.addEventListener('click',e=>{const b=e.target.closest('button');if(b)openS(b.dataset.s)});
 document.querySelectorAll('.sheet').forEach(x=>{
  const p=x.firstElementChild;p.tabIndex=-1;
+ x.addEventListener('touchmove',e=>{if(e.cancelable)e.preventDefault()},{passive:false});
  x.addEventListener('click',e=>{if(e.target===x||e.target.closest('[data-close]'))openS('home')});
  let y0=null,dy=0,t0=0,drag=false;
  p.addEventListener('pointerdown',e=>{y0=e.clientY;dy=0;t0=e.timeStamp;drag=false});
