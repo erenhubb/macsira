@@ -61,15 +61,21 @@ try:
         t["ts"] = {"played": s["fixtures"]["played"]["total"] or 0,
                    "yellow": cards("yellow"), "red": cards("red"),
                    "pen": s["penalty"]["total"] or 0}
-    # 3) Bitmis lig maclari listesi
+    # 3) Bitmis lig maclari listesi (ev sahibi/deplasman ve rakip adlariyla)
     for tid, t in T.items():
-        if tid in F:
+        if F.get(tid) and "h" in F[tid][0]:
             continue
         fx = get(f"/fixtures?league={t['lid']}&season={SEASON}&team={tid}&status=FT")
-        F[tid] = sorted(({"id": x["fixture"]["id"], "date": x["fixture"]["date"],
-                          "gf": x["goals"]["home"] if x["teams"]["home"]["id"] == int(tid) else x["goals"]["away"],
-                          "ga": x["goals"]["away"] if x["teams"]["home"]["id"] == int(tid) else x["goals"]["home"]}
-                         for x in fx), key=lambda m: m["date"], reverse=True)
+        rows = []
+        for x in fx:
+            home = x["teams"]["home"]["id"] == int(tid)
+            hg, ag = x["goals"]["home"], x["goals"]["away"]
+            rows.append({"id": x["fixture"]["id"], "date": x["fixture"]["date"],
+                         "hid": x["teams"]["home"]["id"], "aid": x["teams"]["away"]["id"],
+                         "h": x["teams"]["home"]["name"], "a": x["teams"]["away"]["name"],
+                         "hg": hg, "ag": ag,
+                         "gf": hg if home else ag, "ga": ag if home else hg})
+        F[tid] = sorted(rows, key=lambda m: m["date"], reverse=True)
     # 4) Mac istatistikleri: once her takimin en yeni maclari, sirayla
     depth = 0
     while True:
@@ -92,6 +98,12 @@ def avg(vals):
 def pct(flags):
     return round(100 * sum(flags) / len(flags), 1) if flags else None
 
+def son(m):
+    x = S.get(str(m["id"]), {})
+    hc, ac = x.get(str(m["hid"]), {}).get("Corner Kicks"), x.get(str(m["aid"]), {}).get("Corner Kicks")
+    return {"d": m["date"][:10], "h": m["h"], "a": m["a"], "hg": m["hg"], "ag": m["ag"],
+            "hc": None if not x else int(num(hc)), "ac": None if not x else int(num(ac))}
+
 out = []
 for tid, t in T.items():
     ms = F.get(tid, [])
@@ -108,7 +120,8 @@ for tid, t in T.items():
         "kart":   {"v": round((ts["yellow"] + ts["red"]) / p, 2) if p else None, "n": p},
         "kg":     {"v": pct([m["gf"] > 0 and m["ga"] > 0 for m in sc]), "n": n},
         "ust25":  {"v": pct([m["gf"] + m["ga"] > 2.5 for m in sc]), "n": n},
-        "alt25":  {"v": pct([m["gf"] + m["ga"] < 2.5 for m in sc]), "n": n}}})
+        "alt25":  {"v": pct([m["gf"] + m["ga"] < 2.5 for m in sc]), "n": n}},
+        "son10": [son(m) for m in sc[:10] if "h" in m]})
 
 total = sum(len(v) for v in F.values())
 done = sum(1 for v in F.values() for m in v if str(m["id"]) in S)
