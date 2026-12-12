@@ -167,12 +167,15 @@ $('lig').addEventListener('change',e=>{lig=e.target.value;if(D)render()});
 document.querySelectorAll('[data-o]').forEach(b=>b.addEventListener('click',()=>{ord=b.dataset.o;document.querySelectorAll('[data-o]').forEach(x=>x.setAttribute('aria-pressed',x===b));if(D)render()}));
 
 const nav=document.querySelector('.bnav');
-let openK='home';
+let openK='home',lockY=null;
+const lockScroll=on=>{const b=document.body;
+ if(on&&lockY===null){lockY=scrollY;document.documentElement.classList.add('lock');Object.assign(b.style,{position:'fixed',top:-lockY+'px',left:'0',right:'0',width:'100%'})}
+ else if(!on&&lockY!==null){const y=lockY;lockY=null;document.documentElement.classList.remove('lock');Object.assign(b.style,{position:'',top:'',left:'',right:'',width:''});scrollTo(0,y)}};
 const openS=k=>{
  nav.querySelectorAll('button').forEach(b=>b.dataset.s===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
  document.querySelectorAll('.sheet.on').forEach(x=>{if(x.id!=='sh-'+k){x.classList.remove('up');x.firstElementChild.style.transform='';setTimeout(()=>{if(!x.classList.contains('up'))x.classList.remove('on')},260)}});
  openK=k;
- document.documentElement.classList.toggle('lock',k!=='home');
+ lockScroll(k!=='home');
  if(k!=='home'){const x=$('sh-'+k);x.classList.add('on');x.offsetWidth;x.classList.add('up');x.firstElementChild.focus({preventScroll:true})}
 };
 nav.addEventListener('click',e=>{const b=e.target.closest('button');if(b)openS(b.dataset.s)});
